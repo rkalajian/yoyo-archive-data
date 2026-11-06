@@ -73,7 +73,7 @@
                 {
                     "url": "https://yoyoarchive.org/wp-content/uploads/1996/07/II1996.pdf",
                     "title": "1996 Infinite Illusions Summer/Fall Catalog",
-                    "type": "pdf"
+                    "type": "application/pdf"
                 }
             ]
         },
@@ -103,7 +103,7 @@
                 {
                     "url": "https://yoyoarchive.org/wp-content/uploads/1997/07/II97-98.pdf",
                     "title": "1997 Infinite Illusions Retail Catalog",
-                    "type": "pdf"
+                    "type": "application/pdf"
                 }
             ]
         },
@@ -133,7 +133,7 @@
                 {
                     "url": "https://yoyoarchive.org/wp-content/uploads/1999/07/II1999.pdf",
                     "title": "1999 Infinite Illusions Spring/Summer Catalog",
-                    "type": "pdf"
+                    "type": "application/pdf"
                 }
             ]
         },
@@ -163,7 +163,7 @@
                 {
                     "url": "https://yoyoarchive.org/wp-content/uploads/2001/07/II2001.pdf",
                     "title": "2001 Infinite Illusions Catalog",
-                    "type": "pdf"
+                    "type": "application/pdf"
                 }
             ]
         },
@@ -283,7 +283,7 @@
                 {
                     "url": "https://yoyoarchive.org/wp-content/uploads/2012/07/YoYoFactory-Catalog-2012.pdf",
                     "title": "2012 YoyoFactory Catalog",
-                    "type": "pdf"
+                    "type": "application/pdf"
                 }
             ]
         },

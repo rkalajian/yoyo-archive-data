@@ -287,6 +287,33 @@
         "folio": 320
     },
     {
+        "id": 9220,
+        "slug": "a-look-at-the-layer-infinity-classic",
+        "url": "https://yoyoarchive.org/reviews/a-look-at-the-layer-infinity-classic",
+        "type": "review",
+        "title": "A Look at the Layer Infinity Classic",
+        "date_modified": "2026-10-31",
+        "content": "Inspired by vintage Russel yo-yos, Layer Infinity's Classic is a design I've only seen, yet never played until now. Using Kasm guts, the Classic modernizes things and lets players throw modern 0a or use bearing locks for fixed-axle play. Since the whole thing can be taken apart, players can swap cap colors to mix and match to their heart's content.\n\nI've only recently started playing with 3D-printed yo-yos, and so far I've been pretty impressed with the quality obtained using the technology. Layer Infinity, however, takes things to the next level. The Classic feels like a professionally manufactured throw, with a solid feel, snappy response, and a comfortable 51g weight.\n\nWhile throwing standard Gravity Pulls, Forward Passes, and Breakaways, the Classic excels with an almost instant response. Looping is very smooth, but take my word here with a grain of salt as I'm not a 2a player. With a lighter toss, the Classic sleeps well, but still responds nicely for stalls, though catching it is a bit trickier due to the gap width and shape. That being said, I was able to perform a few Kick Flips with it. I'm proud of myself for that. Don't diminish my accomplishments.\n\nThe Classic is a throwback to yo-yos that I don't remember playing with as a child; it certainly invokes a nostalgic feel when playing it, especially if you're using the Jazz colorway, a combination suggested to Layer Infinity by the Yoyo Boomers Club. It's a great yo-yo to mindlessly throw down and pull up. I use it on walks, or while on conference calls for work. I've attempted a bit more 0a play with it, but I'm just not up to snuff to pull it off with much success.\n\nDon't let the fact that this throw is 3D-printed discourage you from trying it. It's a ton of fun, built well, and it's just as deserving in a collection as any other like it.",
+        "meta": {
+            "yya_quoted_voice": "1"
+        },
+        "terms": {
+            "yya_material": [
+                "pla"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "classic",
+                    "url": "https://yoyoarchive.org/products/classic",
+                    "title": "Classic"
+                }
+            ]
+        },
+        "folio": 4511
+    },
+    {
         "id": 9247,
         "slug": "a-look-at-the-mk1-laze",
         "url": "https://yoyoarchive.org/reviews/a-look-at-the-mk1-laze",
@@ -1178,6 +1205,38 @@
         "folio": 293
     },
     {
+        "id": 9183,
+        "slug": "review-japan-technology-fractal-a-tier",
+        "url": "https://yoyoarchive.org/reviews/review-japan-technology-fractal-a-tier",
+        "type": "review",
+        "title": "Review: Japan Technology | Fractal | A-tier",
+        "date_modified": "2026-10-31",
+        "content": "Specs:\n\nDiameter - 56.22mm\n\nWidth - 44.07mm\n\nWeight - 64.6g\n\nMaterials - ??? Alu Body + SS Rims\n\nNote: There are different variations of this yoyo. The variations mostly seem to be in the rim interfacing, but just understand that the version I was sent and playtested is the version in the pic above. I can’t speak for the other version which has a slightly different rim interface (pictured below in a spoiler) if there are any play variations I wouldn’t know.\n\nAlso, this is a big one so buckle up. JT makes interesting things I guess.\n\nDifferent Version (note how there’s no line between the aluminum and steel)\n\nThe Fractal’s a far more standard yoyo compared to some of the other wacky offerings I’ve played from Japan Technology. The Shade was particularly obtuse and odd to me; the Jugemu was a modern-spec beast that needed some adjusting. The Fractal is, certainly more normal than both of these.\n\nSo the Fractal is kinda awesome. It’s very much a do-it-all yoyo. Probably one of the most reliable yoyos I’ve ever played with in the sense that it has a flexibility to it that just never gets in the way of anything you do. It’s not too big. It’s not too wide. It’s not too heavy or too light. It’s a truly impressively well-tuned yoyo. Perhaps a little unnatural feeling with the rimweight, but overall, the Fractal is insanely reliable and flexible for a lot of different playstyles. It controls well and it’s not uncontrollably fast.\n\nBut what’s the drawback? Why not SS-Tier if it’s so good?\n\nFor one, it’s extremely expensive for Alu + SS. Generally speaking, the price of a yoyo doesn’t mean anything to me. I say a yoyo is worth as much as you’re willing to pay. But, the $250 pricetag of the Fractal is an extremely tall ask. If you can justify that pricetag, ball out. If not: Use that money on other things. Simple as.\n\nThis leads me to the second thing. It’s a GREAT yoyo don’t misunderstand. But, the difference between that $250 price tag and the more budget-conscious price points for similarly shaped and performant yoyos is only as important as you are willing to justify. I wouldn’t be able to justify purchasing a Fractal over a Nucleon or an Overdrive Draupnir, even though I like the Fractal more than both. The play difference is there, enough for me to prefer the Fractal, but not to the point where I’m willing to fork out $250 when I have things juuust similar enough.\n\nTl;dr: Super good but the pricetag is a bit hard to justify even if it’s arguably better or more fun than other similarly-shaped and similarly-performant yoyos.\n\nPlay: Competitive\n\nPower: PowerfulSpeed: AverageControllability: EasyStability: Build Different\n\nValue: TerribleBind: AverageSturdiness: Average(?)",
+        "meta": {
+            "yya_quoted_voice": false
+        },
+        "terms": {
+            "yya_material": [
+                "stainless-steel"
+            ],
+            "yya_play_style": [
+                "1a",
+                "3a",
+                "5a"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "fractal",
+                    "url": "https://yoyoarchive.org/products/fractal",
+                    "title": "Fractal"
+                }
+            ]
+        },
+        "folio": 4507
+    },
+    {
         "id": 9203,
         "slug": "review-japan-technology-jugemu-24-a-tier",
         "url": "https://yoyoarchive.org/reviews/review-japan-technology-jugemu-24-a-tier",
@@ -1276,6 +1335,38 @@
         "folio": 125
     },
     {
+        "id": 9201,
+        "slug": "review-w1ld-adrenaline-s-tier",
+        "url": "https://yoyoarchive.org/reviews/review-w1ld-adrenaline-s-tier",
+        "type": "review",
+        "title": "Review: W1LD | Adrenaline | S-Tier",
+        "date_modified": "2026-10-31",
+        "content": "Specs:\n\nDiameter - 55mm\n\nWidth - 50mm\n\nWeight - 65.9g\n\nMaterials - 6061 Alu Body w/ PC Rings and SS Rims\n\nSampled this at Worlds.\n\nProbably the most hyped yoyo at the W1LD booth. Pretty much everyone wanted to try this yoyo the second we walked onto the venue: And a LOT of people really loved it.\n\nI definitely preferred some other options, but the Adrenaline stands out as the fastest yoyo I’ve ever played with. Insanely good in every other regard as well. The biggest drawback is that the yoyo was unwieldy and the build makes it questionable in regards to its sturdiness.\n\nW1LD was on a roll at Worlds if you couldn’t tell. And I’ve only done two of their yoyos.\n\nPlay: Competitive\n\nPower: AverageSpeed: Speed DemonControllability: DifficultStability: Average\n\nValue: AverageBind: AverageSturdiness: Be Gentle",
+        "meta": {
+            "yya_quoted_voice": false
+        },
+        "terms": {
+            "yya_material": [
+                "6061",
+                "polycarbonate",
+                "stainless-steel"
+            ],
+            "yya_play_style": [
+                "1a"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "adrenaline",
+                    "url": "https://yoyoarchive.org/products/adrenaline",
+                    "title": "Adrenaline"
+                }
+            ]
+        },
+        "folio": 4509
+    },
+    {
         "id": 9216,
         "slug": "review-w1ld-anceps-a-tier",
         "url": "https://yoyoarchive.org/reviews/review-w1ld-anceps-a-tier",
@@ -1306,6 +1397,37 @@
         "folio": 127
     },
     {
+        "id": 9209,
+        "slug": "review-w1ld-wilder-ss-tier",
+        "url": "https://yoyoarchive.org/reviews/review-w1ld-wilder-ss-tier",
+        "type": "review",
+        "title": "Review: W1LD | Wilder | SS-Tier",
+        "date_modified": "2026-10-31",
+        "content": "Specs:\n\nDiameter - 56.87mm\n\nWidth - 48.21mm\n\nWeight - 64.8g\n\nMaterials - 7075 Alu Body w/ SS Rims\n\nMy favorite yoyo. Like a good middle ground between the Miracle and the GTR-JS. Probably one of my favorite colorways of all time with the summer stars colorway too.\n\nSolid feeling, very maneuverable. The pacing isn’t particularly fast like the GTR-JS, but its weight doesn’t feel as forward as the Miracle’s weight feels. A very very nice middle ground. I think the only thing I’d tweak is to give the rim a slight curve.\n\nReally good for just about anything. Crazy good for zontals and zoning in particular.\n\nPlay: Competitive\n\nPower: PowerfulSpeed: AverageControllability: EasyStability: Solid\n\nValue: AverageBind: AverageSturdiness: Play Hard",
+        "meta": {
+            "yya_quoted_voice": "1"
+        },
+        "terms": {
+            "yya_material": [
+                "7075",
+                "stainless-steel"
+            ],
+            "yya_play_style": [
+                "1a"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "wilder",
+                    "url": "https://yoyoarchive.org/products/wilder",
+                    "title": "Wilder"
+                }
+            ]
+        },
+        "folio": 4510
+    },
+    {
         "id": 9204,
         "slug": "review-w1ld-wilderness-7075-ss-tier",
         "url": "https://yoyoarchive.org/reviews/review-w1ld-wilderness-7075-ss-tier",
@@ -1334,6 +1456,67 @@
         "terms": {},
         "relations": {},
         "folio": 14
+    },
+    {
+        "id": 9186,
+        "slug": "review-yoyofriends-graviton-y-ss-tier",
+        "url": "https://yoyoarchive.org/reviews/review-yoyofriends-graviton-y-ss-tier",
+        "type": "review",
+        "title": "Review: Yoyofriends | Graviton: Y | SS-Tier",
+        "date_modified": "2026-10-31",
+        "content": "Specs:\n\nDiameter - 55.33mm\n\nWidth - 47mm\n\nWeight - 65.15g\n\nMaterials - 7068 Alu\n\nBig one inbound\n\nSaw this get accidentally leaked on Yoyofriends’ Instagram and instantly knew I was gonna cop. The shape, hub, and specs are all about what I’m into. But, I’ve had plenty of yoyos that I was completely not into come out great, and I’ve had plenty of yoyos that I was super excited for come out to be just kinda neat, or in some cases, not great.\n\nIn the case of the Graviton: Y, not only did it live up to what I hoped it was gonna be, but it ended up far exceeding my expectations.\n\nThe Graviton: Y just feels SO GOOD to use in basically ALL scenarios. The pacing and weight distribution of this yoyo feel similar to the Galaxy Diver’s sensation of rim-weightedness in tandem with its pacing that makes it feel super controlled, and coming in at the right places to bring forward an extremely refined and pleasant playfeel.\n\nThe pacing of this yoyo isn’t necessarily fast but how it controls and moves makes it an extremely unrestrictive and pleasant feeling yoyo for speed.\n\nThe power of this yoyo is extremely pleasant as well. There are absolutely zero doubts in play relative to how gently and comfortably the Graviton: Y comes back to your hand. The combination of tight controllability, and solid stability makes the Graviton: Y an insanely good yoyo for zoning.\n\nAdd in those two factors, as well as the shape, for zontals, Graviton: Y pops off. This yoyo is one of the best monometals I’ve played with for Zontals in a long time.\n\nThe shape is the biggest plus for this yoyo. It’s SO comfortable and pleasant in the hand. It just feels good to hold and look at. Yoyofriends nailed it with the Graviton: Y.\n\nMy only nitpicks are:\n\nthe lip of the rim’s outer face and the rim’s profile face could maybe go for a little deeper of a filet. It’s not necessarily sharp, but I’ve noticed it.\n\nadding some design element to make the rim bulge this yoyo has a bit more aesthetically pleasing would be nice, but I’m not sure what that could be.\n\nThat’s it. This yoyo hits hard. Seriously good yoyo. Easily my favorite yoyo from Yoyofriends yet.\n\ntl;dr: Good yoyo super great\n\nPlay: Competitive\n\nPower: PowerfulSpeed: AverageControllability: Direct ControlStability: Solid\n\nValue: AverageBind: TightSturdiness: Play Hard",
+        "meta": {
+            "yya_quoted_voice": false
+        },
+        "terms": {
+            "yya_material": [
+                "7068"
+            ],
+            "yya_play_style": [
+                "1a",
+                "5a"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "graviton-y",
+                    "url": "https://yoyoarchive.org/products/graviton-y",
+                    "title": "Graviton:Y"
+                }
+            ]
+        },
+        "folio": 4508
+    },
+    {
+        "id": 9207,
+        "slug": "review-yoyorecreation-savage-a-tier",
+        "url": "https://yoyoarchive.org/reviews/review-yoyorecreation-savage-a-tier",
+        "type": "review",
+        "title": "Review: Yoyorecreation | Savage | A-Tier",
+        "date_modified": "2026-10-31",
+        "content": "Specs:\n\nDiameter - 56mm\n\nWidth - 50mm\n\nWeight - 68g\n\nMaterials - 7075(?) W/ Alu Body & PC Rings\n\nOne of the most hype yoyos in the competitive scene right now. At Worlds basically everyone was trying to either get their hands on this or try it. Not a single person I’ve met has said they thought this yoyo sucked or that they didn’t like it.\n\nAnd yeah- I get it. It’s insanely good. Based on performance alone it could easily be SS-Tier. But there’s one glaring issue.\n\nThis yoyo is SO fatiguing to use. Forget using this yoyo if you’re physically exhausted. Didn’t sleep well and still feeling groggy? Muscles just not fired up properly for the day? You’ll feel it.\n\nIt has a VERY forward presence and because it’s on the heavier side, you feel it. The Savage is CRAZY powerful. Slightly above average speed, stability is insane. In most cases, a yoyo built like the savage would be hard to control but because it has such a forward presence and it’s heavy, it’s not the worst thing to control. Fairly average in that regard.\n\nThis yoyo is a beast for zoning and zontals in particular. When I asked pros what they thought of this yoyo before I got it, literally all of them said “It makes hard tricks easy”\n\nThis yoyo definitely fits the bill for a yoyoer like Ayumu Kasuga. Yoyorecreation claims it’s perfect for players looking to be aggressive and high-speed, they’re not lying.\n\nI’d rate it higher but this yoyo can be exhausting. Definitely not for everyone either.\n\nPlay: Competitive\n\nPower: Horse-KickSpeed: AverageControllability: AverageStability: Built Different\n\nValue: BadBind: AverageSturdiness: Be Gentle(?)",
+        "meta": {
+            "yya_quoted_voice": "1"
+        },
+        "terms": {
+            "yya_material": [
+                "7075"
+            ],
+            "yya_play_style": [
+                "1a"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "savage",
+                    "url": "https://yoyoarchive.org/products/savage",
+                    "title": "Savage"
+                }
+            ]
+        },
+        "folio": 4512
     },
     {
         "id": 9206,

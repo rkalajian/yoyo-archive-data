@@ -701,6 +701,24 @@
         "relations": {}
     },
     {
+        "id": 28422,
+        "slug": "burnt-love",
+        "url": "https://yoyoarchive.org/companies/burnt-love",
+        "type": "company",
+        "title": "Burnt Love",
+        "date_modified": "2026-11-03",
+        "content": "Pyrotechnic's Burnt Love, also known as Burnt Love Yo-Yo Modifications, is a small yo-yo modification and accessory shop in Boise, Idaho, run by the yo-yo player known as Pyrotechnic and a partner. It machines other brands' yo-yos on a lathe, for example bearing conversions of Freehand-style yo-yos, and sells counterweights, threaders and strings. The owners say Pyrotechnic has modified yo-yos since the early 2000s and started doing so professionally around 2006.\nIts own releases began in July 2021 with the M.O.T.H., a modified plastic dollar-store yo-yo, followed by Moth Ballz counterweights in 2023. From late 2024 it also 3D prints items, including the Dipteran yo-yo (a design by forum member Keith, released with his approval), Berriez and Frenzy Cubez counterweights. Sales are by direct message on Instagram and Facebook. Burnt Love is a modification shop rather than a manufacturer; most of its work is one-off modifications of other brands' yo-yos.\nSources: Burnt Love's threads on YoYoExpert (2021 to 2026), and its Facebook and Instagram pages.",
+        "meta": {
+            "yya_social_facebook": "https://www.facebook.com/pyrotechnicsburntlove",
+            "yya_social_instagram": "https://www.instagram.com/pyrotechnicsburntlove/",
+            "yya_type": [
+                "Yo-yo Brand"
+            ]
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
         "id": 3666,
         "slug": "buzz-on-industries",
         "url": "https://yoyoarchive.org/companies/buzz-on-industries",
@@ -796,6 +814,25 @@
                 "Yo-yo Brand"
             ],
             "yya_website": "https://www.channelcraft.com/"
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 28376,
+        "slug": "chaos-strings",
+        "url": "https://yoyoarchive.org/companies/chaos-strings",
+        "type": "company",
+        "title": "Chaos Strings",
+        "date_modified": "2026-10-30",
+        "content": "Chaos Strings, trading as Chaos Yoyos, was a yo-yo string maker that sold through chaosyoyos.com and through One Drop YoYos. Its website describes strings made for competition and hobby play, with each formula tested and each batch checked for elasticity; batches that failed were donated. The site credits ownership to \"randell short string MFG Co.\"\n\nThe brand was selling by March 2009, when a player reported ordering 50 strings from One Drop. It offered four formats: 102 and 122 regular poly, and 422 and 622 premium blends. Players praised durability and custom colors. A player reported that business resumed in April 2011, and complaints of delayed orders appear in 2012. A 2015 forum post says the maker had faded out of the string business. The end date is not documented.\n\nSummarized from Chaos Yoyos' own website (Internet Archive snapshot, Aug 2011) and YoYoExpert forum threads (2009 to 2015).",
+        "meta": {
+            "yya_social_facebook": "http://www.facebook.com/pages/Chaos-Yoyos/111316425547824",
+            "yya_social_x": "http://www.twitter.com/chaosyoyos",
+            "yya_type": [
+                "Yo-yo Brand"
+            ],
+            "yya_website": "http://chaosyoyos.com/"
         },
         "terms": {},
         "relations": {}
@@ -2047,6 +2084,22 @@
         "relations": {}
     },
     {
+        "id": 28423,
+        "slug": "imikeya",
+        "url": "https://yoyoarchive.org/companies/imikeya",
+        "type": "company",
+        "title": "IMIKEYA",
+        "date_modified": "2026-11-03",
+        "content": "IMIKEYA is a brand with an Amazon store that sells toys and other consumer goods, including a small wooden yo-yo ball for children. No founding year, location or owner details are published, and the brand has no yo-yo-specific history; the Archive lists it because of that one wooden yo-yo.\nSource: IMIKEYA's Amazon store listing (amazon.com, ASIN B0F5Y3MY3N).",
+        "meta": {
+            "yya_type": [
+                "Yo-yo Brand"
+            ]
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
         "id": 24385,
         "slug": "imperial-toy-company",
         "url": "https://yoyoarchive.org/companies/imperial-toy-company",
@@ -2267,6 +2320,25 @@
         "meta": {
             "yya_closed": "2017",
             "yya_founded": "2011"
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 27723,
+        "slug": "kitty-string",
+        "url": "https://yoyoarchive.org/companies/kitty-string",
+        "type": "company",
+        "title": "Kitty String",
+        "date_modified": "2026-10-22",
+        "content": "Kitty String is a yo-yo string maker. According to its own and retailer descriptions, owner Hiro Koba began making strings in the Philippines in 2007, and the company later marketed Made in Japan lines after moving its base to Japan in 2020. Retailer listings indicate that batches from August 2023 onward are again produced in the Philippines. It makes 100% polyester string in several thicknesses and has released signature strings with players. In April 2025 it partnered with Wicked YoYos on Wicked Weaves.\n\nSummarized from Kitty String's Facebook page and the Yo-Yo Store REWIND Kitty String collection page.",
+        "meta": {
+            "yya_founded": "2007",
+            "yya_social_facebook": "https://www.facebook.com/Kittystring.yoyostring/",
+            "yya_social_instagram": "https://www.instagram.com/kittystringyoyo/",
+            "yya_type": [
+                "Yo-yo Brand"
+            ]
         },
         "terms": {},
         "relations": {}
@@ -2581,6 +2653,22 @@
             "yya_founded": "2022",
             "yya_social_facebook": "https://www.facebook.com/groups/milehighyoyo/",
             "yya_social_instagram": "https://www.instagram.com/milehighyoyo/",
+            "yya_type": [
+                "Yo-yo Brand"
+            ]
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 28424,
+        "slug": "minerj",
+        "url": "https://yoyoarchive.org/companies/minerj",
+        "type": "company",
+        "title": "MinerJ",
+        "date_modified": "2026-11-03",
+        "content": "MinerJ is the YoYoExpert forum handle of Jason, an individual hobbyist who designs and 3D-prints yo-yos. He has been active on the forum since February 2025, plays modern 1A and some 2A, and describes himself as obsessed with modern 0A. He says he does not sell his designs; his Honeycomb responsive yo-yos are published as a free-to-download model on MakerWorld under a standard digital file license, and he gives printed samples and prizes to other forum members.\nHis designs include the Honeycomb (2025), early printed throws built around snap-in POG-size caps, the commissioned Mid, a flexible hex counterweight and several display stands. MinerJ is an individual maker, not a commercial brand.\nSources: MinerJ's forum profile and threads on YoYoExpert (2025 to 2026) and his MakerWorld listings.",
+        "meta": {
             "yya_type": [
                 "Yo-yo Brand"
             ]
@@ -3703,14 +3791,14 @@
         "url": "https://yoyoarchive.org/companies/spyy",
         "type": "company",
         "title": "SPYY",
-        "date_modified": "2006-01-01",
+        "date_modified": "2026-10-29",
         "content": "SPYY (Saturn Precision Yo-Yos) was a boutique Canadian yo-yo manufacturer based in Calgary, Alberta. Founded by mechanical engineer Steve Buffel — who began experimenting with yo-yo design as a side project at his motorsports engineering firm in 2003 — the company launched its first consumer products in early 2006 and quickly earned a reputation for precision machining, tight tolerances, and thoughtful design. All SPYY yo-yos were manufactured in Canada.The brand built a world-class team including Guy Wright, Ed Haponik, Alexis JV, Nate Sutter, Sebastian Brock, and Jonathan Robinson. SPYY collaborated with fellow Canadian company CLYW on the Galactic Goose, and with wood yo-yo maker TMBR on the annual eH fixed-axle signature series for Ed Haponik. The company officially closed on July 20, 2013, having shipped approximately 10,000 yo-yos over its lifetime. Buffel returned in 2015 with the limited TYY-01 titanium release and continued the eH wood series through 2016.",
         "meta": {
             "yya_founded": "2006",
             "yya_type": [
                 "Yo-yo Brand"
             ],
-            "yya_website": "https://spyy.com"
+            "yya_website": "https://web.archive.org/web/20130720113044/http://spyy.com/"
         },
         "terms": {},
         "relations": {}
@@ -4192,6 +4280,23 @@
         "relations": {}
     },
     {
+        "id": 28425,
+        "slug": "trycatchthrow",
+        "url": "https://yoyoarchive.org/companies/trycatchthrow",
+        "type": "company",
+        "title": "TryCatchThrow",
+        "date_modified": "2026-11-03",
+        "content": "TryCatchThrow is the YoYoExpert forum handle of Keith, a hobbyist who designs, prints and sells small batches of 3D-printed yo-yos on the forum. He joined the forum in December 2021. He has no brand website or store; he sells by posting on YoYoExpert, with PayPal Goods & Services and shipping within the continental United States, and publishes some designs as free files on Printables under a Creative Commons Attribution license.\nHis throws include the fixed-axle Pixie (2024, shaped in the spirit of the Butterfly) and Cardigan (2024), the modern responsive Firefly (2025), the Brute, The Cog, the Pixiefly (2026) and The Planet, a free unresponsive design (2025). He also makes replacement axles for TMBR yo-yos, TPU counterweights and TPU tops, and designed the unresponsive yo-yo that Burnt Love released as the Dipteran. TryCatchThrow is an individual maker, not a commercial brand.\nSources: TryCatchThrow's threads on YoYoExpert (2024 to 2026) and his Printables profile.",
+        "meta": {
+            "yya_type": [
+                "Yo-yo Brand"
+            ],
+            "yya_website": "https://www.printables.com/@TryCatchThro_2868730"
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
         "id": 24424,
         "slug": "turnbuckle-yoyo",
         "url": "https://yoyoarchive.org/companies/turnbuckle-yoyo",
@@ -4224,6 +4329,26 @@
                 "Yo-yo Brand"
             ],
             "yya_website": "https://www.turnerreturntops.com/"
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 28426,
+        "slug": "turning-a-tilly",
+        "url": "https://yoyoarchive.org/companies/turning-a-tilly",
+        "type": "company",
+        "title": "Turning a Tilly",
+        "date_modified": "2026-11-03",
+        "content": "Turning a Tilly is a small woodworking business that turns and makes wood items, including pens, pencils, wands, light sabers, cutting boards, wine bottle stoppers, game boards and holiday pieces. Its online shop at turningatilly.com sells a wooden yo-yo among these, which makes it a craft maker rather than a dedicated yo-yo brand. The same maker runs a woodworking channel called Wood Shop Rejects. No founding year, location or owner details are published.\nSources: turningatilly.com and the maker's linked social pages.",
+        "meta": {
+            "yya_social_facebook": "https://www.facebook.com/TurningaTillyWoodArt",
+            "yya_social_instagram": "https://www.instagram.com/woodshoprejects/",
+            "yya_social_youtube": "https://www.youtube.com/@WoodShopRejects",
+            "yya_type": [
+                "Yo-yo Brand"
+            ],
+            "yya_website": "https://www.turningatilly.com"
         },
         "terms": {},
         "relations": {}
@@ -4525,10 +4650,11 @@
         "url": "https://yoyoarchive.org/companies/wickedyoyos",
         "type": "company",
         "title": "Wickedyoyos",
-        "date_modified": "2024-10-20",
+        "date_modified": "2026-10-22",
         "content": "Wickedyoyos was created by Owen Kroeger, a 16 year old yoyo player that had only been yoyoing for a year at the time, on August of 2023. Owen worked alongside Jordan Blofeld, Owner of Smashing yoyos and OPyoyos, and created the Jester, their first release, which was released August 1st, 2024 at worlds",
         "meta": {
             "yya_founded": "2023",
+            "yya_social_discord": "https://discord.gg/CBzgA5uvCy",
             "yya_social_instagram": "https://www.instagram.com/wickedyoyos/",
             "yya_type": [
                 "Yo-yo Brand"
@@ -4824,6 +4950,29 @@
                 "Yo-yo Brand"
             ],
             "yya_website": "https://gentrystein.com"
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 28216,
+        "slug": "yoyoexpert",
+        "url": "https://yoyoarchive.org/companies/yoyoexpert",
+        "type": "company",
+        "title": "YoYoExpert",
+        "date_modified": "2026-10-27",
+        "content": "About YoYoExpertYoYoExpert is a yo-yo retailer and brand. It sells yo-yos from many makers and designs its own beginner line, including the SnapBack.",
+        "meta": {
+            "yya_founded": "2008",
+            "yya_social_facebook": "https://facebook.com/yoyoexpert",
+            "yya_social_instagram": "https://instagram.com/yoyoexpert",
+            "yya_social_x": "https://x.com/yoyoexpert",
+            "yya_social_youtube": "https://youtube.com/c/yoyoexpert",
+            "yya_type": [
+                "Retailer",
+                "Yo-yo Brand"
+            ],
+            "yya_website": "https://yoyoexpert.com"
         },
         "terms": {},
         "relations": {}

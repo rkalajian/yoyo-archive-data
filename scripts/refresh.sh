@@ -16,7 +16,7 @@ today="$(date -u +%Y-%m-%d)"
 
 old_manifest="$(git show HEAD:data/manifest.json)"
 
-ssh -o BatchMode=yes "$YYA_SSH" "cd $YYA_SITE_PATH && rm -rf $tmp && wp yya export-dataset --out=$tmp --exclude-content=story"
+ssh -o BatchMode=yes "$YYA_SSH" "export uiwpcli_PHP_FLAVOR=php8.4 && cd $YYA_SITE_PATH && rm -rf $tmp && wp yya export-dataset --out=$tmp --exclude-content=story"
 scp -q -r "$YYA_SSH:yya-export-tmp/data/." data/
 ssh -o BatchMode=yes "$YYA_SSH" "rm -rf $tmp"
 # changelog.json is diffed against an empty export dir, so it would report every record as new.

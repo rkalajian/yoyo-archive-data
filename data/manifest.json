@@ -1,29 +1,29 @@
 {
     "counts": {
-        "product": 4275,
-        "company": 277,
+        "product": 4379,
+        "company": 285,
         "catalog": 19,
-        "competition": 600,
-        "article": 22,
+        "competition": 602,
+        "article": 24,
         "story": 5,
-        "review": 90,
+        "review": 96,
         "profile": 132,
         "yya_media": 9
     },
     "license": "CC BY-SA 4.0",
     "source": "https://yoyoarchive.org",
-    "version": "2026.10.17",
-    "generated": "2026-10-17T22:26:14+00:00",
+    "version": "2026.11.06",
+    "generated": "2026-11-06T16:41:41+00:00",
     "sha256": {
-        "data/product.json": "def08e55465a596c2fe8a0b3d2e87df56fb973ef51f801c500d03e08d8f206ed",
-        "data/company.json": "e80f2fc27bd95076e697676dfc4729a4b4cb8aedd880df57f5bcebd68cee1a6c",
-        "data/catalog.json": "11c87327542322f63468ef03e9fe50ed8eedeb6800071b58df17197ddd2fb8a1",
-        "data/competition.json": "da8defff6543bd19f75b164bdd2b3299a5ecfb9200abc52a7576e8b5cdff8af0",
-        "data/article.json": "8b9438146a2cc063fb265abad6bf3d54cf90714264bcee9cb46329b5395ebb15",
+        "data/product.json": "d3541838a90d2df2ec2b88c76a4ed7c7edc2228170ae06904f3b92cebf03a991",
+        "data/company.json": "6d5b5fd700a6fed2673dac737b0e4d4028a6e8eb79f48dd9b8675c9156e2dd40",
+        "data/catalog.json": "8b8f2fbecf3363d570cbeeda148bd6fa94bcf75276921b509b94e8753335ade2",
+        "data/competition.json": "d5fe2ab52ca4d5b0a9e81e18bfb25913198a148558762f08eb400ed72220c92a",
+        "data/article.json": "5149604ad1862e6ecc8ac74000e6f76fb002e0e98d056d511389b03ca73dc82d",
         "data/story.json": "cb27061cdde385af128fd864afb91c4c58327715cff5543582c0857759f6c106",
-        "data/review.json": "c45f22e6930971e645112e9f1aa8e0836bfcbdedb852328e02aa7fd16bcf2ed2",
+        "data/review.json": "5c5340e491ce2d7033bf4f6759579b5731b5477b829d46f241a9863af0a9ec53",
         "data/profile.json": "d942f6e18505c07002ce434c257f29b8a4b6a782d5eb381f65e3f3e6e6f77dbd",
-        "data/media.json": "3f89a765cc35225a836146f88dafb660fc01e8a14f2095aa270aa56f6ea58448",
+        "data/media.json": "887ca91f975504f9df13716161ae5e6c88e4446920ce9ab37ee8e520f2dde4ec",
         "data/taxonomies.json": "50f161d7f986fb7131a77c7be601ca62318476a8cf1d7a0c7d2896b0133b44e5"
     }
 }

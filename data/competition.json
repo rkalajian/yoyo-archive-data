@@ -567,6 +567,159 @@
         "relations": {}
     },
     {
+        "id": 28498,
+        "slug": "arizona-state-yo-yo-contest-2026",
+        "url": "https://yoyoarchive.org/competitions/arizona-state-yo-yo-contest-2026",
+        "type": "competition",
+        "title": "Arizona State Yo-Yo Contest 2026",
+        "date_modified": "2026-11-03",
+        "content": "About the Arizona State Yo-Yo Contest 2026\n\nThe Arizona State Yo-Yo Contest 2026 was held on November 1, 2026, from 11am to 4pm at Dobson Ranch Recreation Center, 2719 South Reyes, Mesa, Arizona 85202. It was a freestyle contest judged under Czech YoYo Association standards, with two divisions: the Arizona State Champion Division (1A, for competitors under 16) and the PRO Division (all other styles and ages, with a cash prize). Registration was $15 per division and spectator admission was free. Demonstrations were given by Hunter Feuerstein and Matt Szeto. Claudio Presti won the Champion Division with a final score of 95.5, ahead of Miles Huber (88.9) and Mitsuo Maeda (77.0). Christian Harper won the PRO Division with 94.5, ahead of Judah Brasselton (86.6) and Matt Szeto (77.1).",
+        "meta": {
+            "yya_additional_notes": "Organizer: not stated on the official site; the event contact is YoYoFactory\nVenue: Dobson Ranch Recreation Center, 2719 South Reyes, Mesa, AZ 85202, USA\nAttendance: not reported\nFormat: freestyle, judged under Czech YoYo Association standards (Technical 60%, Performance 40%)\nDivisions: Arizona State Champion Division (1A, under 16) and PRO Division (all other styles and ages)\nResults source: the organizer's published score tables dated November 1, 2026 on azyoyo.com, which list 14 competitors per division; entries below 14th, if any, are not shown. Player names are capitalised consistently; the source shows \"huber\" and \"reece\" in lowercase.",
+            "yya_competition_date": "2026-11-01",
+            "yya_competition_notes": "Arizona's 2026 state contest at Dobson Ranch Recreation Center, won by Claudio Presti (Champion Division) and Christian Harper (PRO Division).",
+            "yya_competition_type": "State",
+            "yya_date": "2026",
+            "yya_location": {
+                "address": "Dobson Ranch Recreation Center, 2719 South Reyes, Mesa, AZ 85202, USA",
+                "lat": "33.3862",
+                "lng": "-111.8489"
+            },
+            "yya_results": [
+                {
+                    "division": "Arizona State Champion Division Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Claudio Presti"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Miles Huber"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Mitsuo Maeda"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Isaac Szeto"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Nathaniel Deatherage"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Theron Mills"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Gael Holguin"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Zayden Armstrong"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Enzo Belusic"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Mason Blowe"
+                        },
+                        {
+                            "place": "11th",
+                            "name": "Reece Smedley"
+                        },
+                        {
+                            "place": "12th",
+                            "name": "Isaac Cody"
+                        },
+                        {
+                            "place": "13th",
+                            "name": "Clay Clissold"
+                        },
+                        {
+                            "place": "14th",
+                            "name": "Levi Carpenter"
+                        }
+                    ]
+                },
+                {
+                    "division": "PRO Division Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Christian Harper (1A)"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Judah Brasselton (1A)"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Matt Szeto (2A)"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Ian Tenney (1A)"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Evan Archer (1A)"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Riiyan Leonador (1A)"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Josiah Thomas (1A)"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Gannon McShane"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Santiago Alcocer (1A)"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Nicolaas De Yager (5A)"
+                        },
+                        {
+                            "place": "11th",
+                            "name": "Teak Porter"
+                        },
+                        {
+                            "place": "12th",
+                            "name": "Long John (1A)"
+                        },
+                        {
+                            "place": "13th",
+                            "name": "Daniel Walling"
+                        },
+                        {
+                            "place": "14th",
+                            "name": "Bridget (1A)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "terms": {
+            "yya_play_style": [
+                "1a",
+                "2a",
+                "5a"
+            ]
+        },
+        "relations": {}
+    },
+    {
         "id": 26607,
         "slug": "asia-pacific-yo-yo-championship-ap-2003",
         "url": "https://yoyoarchive.org/competitions/asia-pacific-yo-yo-championship-ap-2003",
@@ -55298,6 +55451,33 @@
                 "1a",
                 "sport",
                 "x-division"
+            ]
+        },
+        "relations": {}
+    },
+    {
+        "id": 28331,
+        "slug": "mini-throwdown-yo-yo-contest-2026",
+        "url": "https://yoyoarchive.org/competitions/mini-throwdown-yo-yo-contest-2026",
+        "type": "competition",
+        "title": "Mini Throwdown Yo-Yo Contest 2026",
+        "date_modified": "2026-10-28",
+        "content": "About the Mini Throwdown Yo-Yo Contest 2026\n\nThe Mini Throwdown was a one-night yo-yo contest hosted by YoYoExpert on Saturday, October 24, 2026, at 25 Main Street, Suite 444 in Northampton, Massachusetts, in association with the DogBite Yo-Yo Club. It follows YoYoExpert's earlier ThrowDown events (first held in 2013 and most recently in 2022 in Easthampton, MA). Three divisions ran: 1A Pro, Sports 1A (13 and up) and Sports 1A (12 and under). Every division was a one-minute freestyle to the player's own music, with entry fees of $15 for 1A Pro and $10 for each Sports division. Prizes were YoYoExpert gift cards: $200, $100 and $50 for the top three in 1A Pro, and $100, $50 and $25 in each Sports division. Registration was handled through compete.yoyocontest.com. Official results had not been published when this entry was drafted.",
+        "meta": {
+            "yya_additional_notes": "Organizer: YoYoExpert (with DogBite Yo-Yo Club)\nVenue: 25 Main Street, Suite 444, Northampton, MA\nDivisions: 1A Pro; Sports 1A (13 & up); Sports 1A (12 & under)\nResults: unverified/not yet published. Competition type left unset (local event; no matching enum value).",
+            "yya_competition_date": "2026-10-24",
+            "yya_competition_notes": "One-night, one-minute-freestyle contest hosted by YoYoExpert in Northampton, MA; results not yet published.",
+            "yya_date": "2026",
+            "yya_location": {
+                "address": "25 Main Street, Suite 444, Northampton, MA, USA",
+                "lat": "",
+                "lng": ""
+            }
+        },
+        "terms": {
+            "yya_play_style": [
+                "1a",
+                "sport"
             ]
         },
         "relations": {}
