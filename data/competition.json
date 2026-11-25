@@ -26847,6 +26847,237 @@
         "relations": {}
     },
     {
+        "id": 31016,
+        "slug": "france-national-yo-yo-contest-2016",
+        "url": "https://yoyoarchive.org/competitions/france-national-yo-yo-contest-2016",
+        "type": "competition",
+        "title": "France National Yo-Yo Contest 2016",
+        "date_modified": "2026-11-10",
+        "content": "About the France National Yo-Yo Contest 2016\n\nThe France National Yo-Yo Contest 2016 was the French national yo-yo championship, with division results published by YoYoNews. The date and venue are not stated in the sources found.",
+        "meta": {
+            "yya_additional_notes": "Organizer: unverified\nVenue: not stated in sources\nAttendance: not reported\nDate: not stated; YouTube finals videos uploaded 2016-08-29, YoYoNews post 2016-09-12.\nScore sheets list some competitors by first name only; surnames for ranks 4-8, 10 matched against other French Nationals results.",
+            "yya_competition_notes": "The France National Yo-Yo Contest 2016, with placements from published results.",
+            "yya_competition_type": "National",
+            "yya_date": "2016",
+            "yya_location": {
+                "address": "France",
+                "lat": "",
+                "lng": ""
+            },
+            "yya_results": [
+                {
+                    "division": "1A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Clément Bertaux"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "William Thamrong"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Quentin Godet"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Paul Regnier"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Pierre Favreau"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Thomas Caen"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Chloe Monsonego"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Ludo"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Wei Fulei"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Tadzio Zenaker"
+                        },
+                        {
+                            "place": "11th",
+                            "name": "Romain"
+                        },
+                        {
+                            "place": "12th",
+                            "name": "Tong"
+                        },
+                        {
+                            "place": "13th",
+                            "name": "Mael"
+                        },
+                        {
+                            "place": "14th",
+                            "name": "Franck"
+                        },
+                        {
+                            "place": "15th",
+                            "name": "Quentin L"
+                        }
+                    ]
+                },
+                {
+                    "division": "X Division Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Quentin Godet"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Clément Bertaux"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Chloe Monsonego"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Tadzio Zenaker"
+                        }
+                    ]
+                }
+            ]
+        },
+        "terms": {
+            "yya_play_style": [
+                "1a",
+                "x-division"
+            ]
+        },
+        "relations": {}
+    },
+    {
+        "id": 31017,
+        "slug": "france-national-yo-yo-contest-2018",
+        "url": "https://yoyoarchive.org/competitions/france-national-yo-yo-contest-2018",
+        "type": "competition",
+        "title": "France National Yo-Yo Contest 2018",
+        "date_modified": "2026-11-10",
+        "content": "About the France National Yo-Yo Contest 2018\n\nThe France National Yo-Yo Contest 2018 was the French national yo-yo championship, with division results published by YoYoNews. The date and venue are not stated in the sources found.",
+        "meta": {
+            "yya_additional_notes": "Organizer: unverified (finals video description cites franceyoyo.fr)\nVenue: not stated in sources\nAttendance: not reported\nDate: not stated; finals video uploaded 2018-10-31, YoYoNews post 2018-11-15.",
+            "yya_competition_notes": "The France National Yo-Yo Contest 2018 (CDF2018), with placements from published score sheets.",
+            "yya_competition_type": "National",
+            "yya_date": "2018",
+            "yya_location": {
+                "address": "France",
+                "lat": "",
+                "lng": ""
+            },
+            "yya_results": [
+                {
+                    "division": "1A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Williams Thamrong"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Quentin Godet"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Thomas Caen"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Paul Regnier"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Mael Szeles"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Tong Ye"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Pierre Favreau"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Chloe Monsonego"
+                        }
+                    ]
+                },
+                {
+                    "division": "International Open Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Vilmos Zoltan Kiss"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Yixing Tan"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Chun Hay Chan"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Hans Yim"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Julia Gutowska"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Yuki Takakura"
+                        }
+                    ]
+                },
+                {
+                    "division": "X Division Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Quentin Godet"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Williams Thamrong"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Alexis Perret"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Chloe Monsonego"
+                        }
+                    ]
+                }
+            ]
+        },
+        "terms": {
+            "yya_play_style": [
+                "1a",
+                "x-division"
+            ]
+        },
+        "relations": {}
+    },
+    {
         "id": 27070,
         "slug": "georgia-state-yo-yo-contest-2013",
         "url": "https://yoyoarchive.org/competitions/georgia-state-yo-yo-contest-2013",
@@ -32125,6 +32356,222 @@
         "terms": {
             "yya_play_style": [
                 "1a"
+            ]
+        },
+        "relations": {}
+    },
+    {
+        "id": 32146,
+        "slug": "illinois-state-skill-toy-championships-2026",
+        "url": "https://yoyoarchive.org/competitions/illinois-state-skill-toy-championships-2026",
+        "type": "competition",
+        "title": "Illinois State Skill Toy Championships 2026",
+        "date_modified": "2026-11-20",
+        "content": "About the Illinois State Skill Toy Championships 2026\n\nThe 2026 Illinois State Skill Toy Championships were held November 7 to 8, 2026 at the Donald E. Stephens Convention Center, 5555 N River Rd, Rosemont, IL 60018, on the main stage of the Chicago Toy & Game Fair (CHITAG). The event was presented by Duncan and Sweets Kendamas. Saturday covered trick ladder contests, workshops and a pro showcase, and Sunday covered the yo-yo freestyle divisions. Registration and results ran on Compete.YoYoContest.com, a service of the National Yo-Yo League. Adrian Velez won 1A ahead of Isaac Viteri and Nathan Joseph, with 21 competitors in the 1A preliminaries and 12 in the finals. Spenser Davis won Dual Hand (2A + 3A), Connor Pflueger won 4A and Brandon Cole won 5A. Sport Freestyle ran in two age groups, won by Noah Leung (12 and under) and Cole Richtsmeier (13 and up).",
+        "meta": {
+            "yya_additional_notes": "Organizer: not stated; presented by Duncan and Sweets Kendamas (skilltoystates.com); registration and results via Compete.YoYoContest.com (National Yo-Yo League)\nVenue: Donald E. Stephens Convention Center, 5555 N River Rd, Rosemont, IL 60018 (Chicago Toy & Game Fair main stage)\nDates: November 7-8, 2026 (Saturday trick ladders and workshops; Sunday Nov 8 yo-yo freestyle divisions)\nAttendance: not reported; 21 competitors in 1A Prelims\nUnverified: 1A Prelims standings not listed; Doc Lucky's Duos listed on the event page but not on the results index; kendama results not covered here; venue coordinates not set.\nSources: compete.yoyocontest.com/results/2026-illinois-state-skill-toy-championships; skilltoystates.com/info-illinois",
+            "yya_competition_date": "2026-11-07",
+            "yya_competition_notes": "Illinois State Skill Toy Championships held Nov 7-8, 2026 at CHITAG in Rosemont; Adrian Velez won 1A.",
+            "yya_competition_type": "State",
+            "yya_date": "2026",
+            "yya_location": {
+                "address": "Donald E. Stephens Convention Center, 5555 N River Rd, Rosemont, IL 60018",
+                "lat": "",
+                "lng": ""
+            },
+            "yya_results": [
+                {
+                    "division": "1A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Adrian Velez"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Isaac Viteri"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Nathan Joseph"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Jonathan So"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Zion Wilson Chambers"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Jethro Chen"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Shane Lubecker"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Colin Cloyd"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Connor Pflueger"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Max Stenger"
+                        },
+                        {
+                            "place": "11th",
+                            "name": "Matt Doyle"
+                        },
+                        {
+                            "place": "12th",
+                            "name": "Andrew Lim"
+                        }
+                    ]
+                },
+                {
+                    "division": "Dual Hand (2A + 3A) Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Spenser Davis (2A)"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Tyler Boshears (2A)"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Buddy Moreno (3A)"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Henry Tasset (3A)"
+                        }
+                    ]
+                },
+                {
+                    "division": "4A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Connor Pflueger"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Zion Wilson Chambers"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Ramir Aguilos"
+                        }
+                    ]
+                },
+                {
+                    "division": "5A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Brandon Cole"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Ramir Aguilos"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Aaron Mellerke"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sport Freestyle Ages 12 & Under Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Noah Leung"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Smithy McKeen"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Conor Allen"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Liam Shields"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Nick Angelo"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Dexter Doremus"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Zayn Hynek"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Xavi Ramos"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "William Walsh"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Harvey Lancaster"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sport Freestyle Ages 13 & Up Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Cole Richtsmeier"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Bennett Scholl"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Joash Kaufman"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Angel Olvera"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Elijah Doremus"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Zain Raza"
+                        }
+                    ]
+                }
+            ]
+        },
+        "terms": {
+            "yya_play_style": [
+                "1a",
+                "2a",
+                "3a",
+                "4a",
+                "5a",
+                "sport"
             ]
         },
         "relations": {}
@@ -56361,6 +56808,373 @@
                 "lat": "40.6764",
                 "lng": "-73.9484"
             }
+        },
+        "terms": {
+            "yya_play_style": [
+                "1a",
+                "x-division"
+            ]
+        },
+        "relations": {}
+    },
+    {
+        "id": 23712,
+        "slug": "new-york-state-yo-yo-contest-2026",
+        "url": "https://yoyoarchive.org/competitions/new-york-state-yo-yo-contest-2026",
+        "type": "competition",
+        "title": "New York State Yo-Yo Contest 2026",
+        "date_modified": "2026-11-20",
+        "content": "About the New York State Yo-Yo Contest 2026\n\nThe 2026 New York State Yo-Yo Contest was held on Saturday, November 7, 2026 (10:00 AM to 5:00 PM) at Saint Stanislaus Kostka Catholic Academy, 12 Newel St, Brooklyn, NY, the first running of the contest at that venue, in the academy's church auditorium. Registration and results ran on Compete.YoYoContest.com, a service of the National Yo-Yo League, and the New York Yo-Yo Club (NYYYC) promoted the event. Kris Toledo won 1A ahead of Geo Gan and Ryan Kim, with 29 competitors in the 1A preliminaries and 16 in the finals. Sean Hung (MA) won X Division ahead of Ben Alexander (RI) and Chester Mah (MA). Sports 1A ran in four age groups, alongside Advanced Youth 1A, Sports X and Doc Lucky's Duos. A YoYoExpert forum announcement described cash prizes: 1A Pro paying $300 for first, $200 for second and $100 for third, X Pro paying $100 to the champion, and a $100 New York State Champion title reserved for NY locals. Head judge was Ryan Connolly.",
+        "meta": {
+            "yya_additional_notes": "Organizer: New York Yo-Yo Club (NYYYC) promoted; registration and results via Compete.YoYoContest.com (National Yo-Yo League)\nVenue: Saint Stanislaus Kostka Catholic Academy, 12 Newel St, Brooklyn, NY 11222 (first year at this venue)\nDate/time: Saturday, November 7, 2026, 10:00 AM to 5:00 PM\nHead judge: Ryan Connolly\nAttendance: not reported; 29 competitors in 1A Prelims\nDivisions/prizes announced (YoYoExpert forum): 1A Pro ($300/$200/$100), X Pro ($100), NY State Champion ($100, NY locals only; stackable with 1A Pro for $400)\nUnverified: which entrant, if any, took the NY State Champion title; 1A Prelims standings not listed; X Division page lists 10 ranked rows although the results index shows 11 competitors.\nSources: compete.yoyocontest.com/results/2026-new-york-state-yo-yo-contest; nyyyc.org/nystates-2026; forums.yoyoexpert.com/t/ny-state-contest-is-back-cash-prizes-new-divisions-nyc-energy/453713",
+            "yya_competition_date": "2026-11-07",
+            "yya_competition_notes": "NY State contest held Nov 7, 2026 in Brooklyn; Kris Toledo won 1A and Sean Hung won X Division. Cash prizes offered: 1A Pro $300/$200/$100, X Pro $100, NY State Champion $100 (NY locals only).",
+            "yya_competition_type": "State",
+            "yya_date": "2026",
+            "yya_location": {
+                "address": "Saint Stanislaus Kostka Catholic Academy, 12 Newel St, Brooklyn, NY 11222",
+                "lat": "40.7233368",
+                "lng": "-73.9462720"
+            },
+            "yya_results": [
+                {
+                    "division": "1A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Kris Toledo"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Geo Gan"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Ryan Kim"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Ari Kim-Ramirez"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Archibald Harrison"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Tey Chang"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Tylor McCallumore"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Drew Buscemi"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Emerson Huang"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Timothy Won"
+                        },
+                        {
+                            "place": "11th",
+                            "name": "Connor McCullough"
+                        },
+                        {
+                            "place": "12th",
+                            "name": "Samuel Bentz"
+                        },
+                        {
+                            "place": "13th",
+                            "name": "Ross Levine"
+                        },
+                        {
+                            "place": "14th",
+                            "name": "Doron Fried"
+                        },
+                        {
+                            "place": "15th",
+                            "name": "Des Bowman"
+                        },
+                        {
+                            "place": "16th",
+                            "name": "Max Nguyen"
+                        }
+                    ]
+                },
+                {
+                    "division": "X Division Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Sean Hung (4A, MA)"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Ben Alexander (5A, RI)"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Chester Mah (3A, MA)"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Drew Buscemi (4A, NY)"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Richard Pigkaso (5A, NY)"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Gabe Wurcel (5A, NY)"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "AnnaFaith Jorgensen (2A, RI)"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Peng-Yu Ang (5A, NY)"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Dylan LaCorata (5A, NY)"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Dylan LaCorata (2A, NY)"
+                        }
+                    ]
+                },
+                {
+                    "division": "Advanced Youth 1A Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Claudio Presti"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Liam Zhou"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Ron Belyavsky"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Benjamin Smith"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "John Macias Jr."
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Eden Haase"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Nicholas Critcher"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sports 1A Ages 9 & Under Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Aiden Hua"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Reid Haydon"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Theophilus Parkinson"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Michael Kozlowski"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Paul Johnson"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Leo Hammer"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sports 1A Ages 10 to 12 Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "James Wong"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Raymond Shou"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Shuaib Saif"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Micah Illian"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Felix Mosereiff"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Markus Chow"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Sam Leventhal"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Harrison Brunner"
+                        },
+                        {
+                            "place": "9th",
+                            "name": "Conrad Silverzweig"
+                        },
+                        {
+                            "place": "10th",
+                            "name": "Logan Legato"
+                        },
+                        {
+                            "place": "11th",
+                            "name": "Hale Haberkorn"
+                        },
+                        {
+                            "place": "12th",
+                            "name": "Avyan Kancherla"
+                        },
+                        {
+                            "place": "13th",
+                            "name": "Andres Nuevo"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sports 1A Ages 13 to 17 Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Lucas Zhuang"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Eli Svatek"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Charlie Memoli"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Ayden Novak"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Kyle Ramos"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Jaiden Lee"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sports 1A Ages 18 & Up Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Howard Huang"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Richard Pigkaso"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Brian Melford"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Albert Xing"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Ilan Hawk"
+                        },
+                        {
+                            "place": "6th",
+                            "name": "Elvis Giordano"
+                        },
+                        {
+                            "place": "7th",
+                            "name": "Gavin Merrick"
+                        },
+                        {
+                            "place": "8th",
+                            "name": "Jahmir Capers"
+                        }
+                    ]
+                },
+                {
+                    "division": "Sports X Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "Kuang Wei (4A)"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Brian Melford (5A)"
+                        },
+                        {
+                            "place": "3rd",
+                            "name": "Des Bowman (4A)"
+                        },
+                        {
+                            "place": "4th",
+                            "name": "Jason Katz (2A)"
+                        },
+                        {
+                            "place": "5th",
+                            "name": "Markus Chow (5A)"
+                        }
+                    ]
+                },
+                {
+                    "division": "Doc Lucky's Duos Results",
+                    "placements": [
+                        {
+                            "place": "1st",
+                            "name": "(EH)² (Emerson Huang)"
+                        },
+                        {
+                            "place": "2nd",
+                            "name": "Yo-bi-Wan Ken-yo-bi (Lucas Zhuang & Charles Memoli)"
+                        }
+                    ]
+                }
+            ]
         },
         "terms": {
             "yya_play_style": [

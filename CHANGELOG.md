@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-25
+
+- product 4908 (+529), company 311 (+26), competition 606 (+4), article 28 (+4), review 97 (+1), profile 153 (+21). Content updates. Other counts unchanged.
+
 ## 2026-11-06
 
 - product 4379 (+104), company 285 (+8), competition 602 (+2), article 24 (+2), review 96 (+6). Content updates. Other counts unchanged.

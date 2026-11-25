@@ -87,8 +87,38 @@
             "parent": ""
         },
         {
+            "slug": "ash",
+            "name": "Ash",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "bamboo",
+            "name": "Bamboo",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "beech",
+            "name": "Beech",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "birch",
+            "name": "Birch",
+            "description": "",
+            "parent": ""
+        },
+        {
             "slug": "brass",
             "name": "Brass",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "cherry",
+            "name": "Cherry",
             "description": "",
             "parent": ""
         },
@@ -119,6 +149,18 @@
         {
             "slug": "magnesium",
             "name": "Magnesium",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "maple",
+            "name": "Maple",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "oak",
+            "name": "Oak",
             "description": "",
             "parent": ""
         },
@@ -189,8 +231,20 @@
             "parent": ""
         },
         {
+            "slug": "walnut",
+            "name": "Walnut",
+            "description": "",
+            "parent": ""
+        },
+        {
             "slug": "wood",
             "name": "Wood",
+            "description": "",
+            "parent": ""
+        },
+        {
+            "slug": "zelkova",
+            "name": "Zelkova",
             "description": "",
             "parent": ""
         }

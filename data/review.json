@@ -406,6 +406,37 @@
         "folio": 609
     },
     {
+        "id": 30411,
+        "slug": "a-look-at-the-paragon-big-squeeze",
+        "url": "https://yoyoarchive.org/reviews/a-look-at-the-paragon-big-squeeze",
+        "type": "review",
+        "title": "A Look at the Paragon Big Squeeze",
+        "date_modified": "2026-11-07",
+        "content": "A limited run from Paragon, the Big Squeeze is an oversized 3D printed yo-yo that uses repurposed Crucial hardware for the guts. It's fairly light for it's size and fits comfortably in the hand despite its larger-than-life dimensions. While not as big as an Orange, it's still fairly large with a width of 61.5mm and a diameter of 64.1mm. Despite its size, the low weight helps it float on the string. Honestly, it may be one of the floatiest throws I've ever played.The guts make it fairly easy to fingerspin, and the rim is wide enough for thumbnail grinds, though the 3d-printed nature doesn't work to well with hand grinds. That's OK, though. This throw looks and feels to be designed more for fun than how in-depth it get get with tricks. Don't get me wrong! It can handle every trick my limited skill set can throw at it, and it's a blast to play with every single time I pick it up.",
+        "meta": {
+            "yya_quoted_voice": false
+        },
+        "terms": {
+            "yya_material": [
+                "plastic"
+            ],
+            "yya_play_style": [
+                "1a",
+                "5a"
+            ]
+        },
+        "relations": {
+            "yya_product": [
+                {
+                    "slug": "big-squeeze",
+                    "url": "https://yoyoarchive.org/products/big-squeeze",
+                    "title": "Big Squeeze"
+                }
+            ]
+        },
+        "folio": 4795
+    },
+    {
         "id": 9229,
         "slug": "a-look-at-the-perpetual-motion",
         "url": "https://yoyoarchive.org/reviews/a-look-at-the-perpetual-motion",
@@ -445,7 +476,7 @@
                 {
                     "slug": "rippledrop",
                     "url": "https://yoyoarchive.org/products/rippledrop",
-                    "title": "RippleDrop"
+                    "title": "RippleDrop (Aluminum)"
                 }
             ]
         },

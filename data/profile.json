@@ -78,6 +78,35 @@
         }
     },
     {
+        "id": 31312,
+        "slug": "akitoshi-tokubuchi",
+        "url": "https://yoyoarchive.org/profiles/akitoshi-tokubuchi",
+        "type": "profile",
+        "title": "Akitoshi Tokubuchi",
+        "date_modified": "2026-11-13",
+        "content": "Akitoshi Tokubuchi\n\nAkitoshi Tokubuchi is a 1A player from Japan. YoYoRewind calls him the 2013 Japan National 1A champion. He was 2nd in 1A at the 2021 and 2022 World Yo-Yo Contests, which were held online, according to the Archive's competition records. He placed 3rd at the 2022 Japan National, won the 2023 West Japan Yo-Yo Contest, and finished 14th at the 2023 World Yo-Yo Contest.\nAs of March 2023 YoYoRewind lists him on Team YoYoFactory, where his signature model Will was reissued in an updated version.",
+        "meta": {
+            "yya_career": "2013 — 1st 1A, Japan National Yo-Yo Contest\n2021 — 2nd 1A, Online World Yo-Yo Contest\n2022 — 2nd 1A, World Yo-Yo Contest; 3rd 1A, Japan National Yo-Yo Contest\n2023 — 1st West Japan Yo-Yo Contest; 14th 1A, World Yo-Yo Contest",
+            "yya_first_archived": "2013",
+            "yya_known_for": "Japan 1A player. 2013 Japan National 1A champion and 2nd in 1A at the World Yo-Yo Contests of 2021 and 2022. YoYoFactory team member with the signature model Will.",
+            "yya_quoted_voice": false,
+            "yya_signature_throw_custom": "Will (YoYoFactory)",
+            "yya_style": [
+                "1A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "yoyofactory",
+                    "url": "https://yoyoarchive.org/companies/yoyofactory",
+                    "title": "YoyoFactory<span style=\"color:var(--wp--preset--color--crimson)\" aria-hidden=\"true\">*</span>"
+                }
+            ]
+        }
+    },
+    {
         "id": 24368,
         "slug": "alex-hattori",
         "url": "https://yoyoarchive.org/profiles/alex-hattori",
@@ -227,6 +256,44 @@
                     "slug": "caribou-lodge-yo-yo-works",
                     "url": "https://yoyoarchive.org/companies/caribou-lodge-yo-yo-works",
                     "title": "Caribou Lodge Yo-Yo Works"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31305,
+        "slug": "andy-audreysickburn",
+        "url": "https://yoyoarchive.org/profiles/andy-audreysickburn",
+        "type": "profile",
+        "title": "Andy (AudreySickburn)",
+        "date_modified": "2026-11-13",
+        "content": "Andy (AudreySickburn)\n\nAndy, who posts as AudreySickburn on the YoYoExpert forums, is the designer behind Sickburn Yo-Yo Workshop and Return Bottoms, and a member of Team Throw-Yo. The Team Throw-Yo page describes Andy as a full-time software development engineer and part-time \"mad yoyo scientist\" who likes fixed axle 0A and classic small bearing throws, and who makes yo-yos that look like they shouldn't work. The archive does not list a surname.\nSickburn Yo-Yo Workshop began as a 3D-printed yo-yo project. In July 2025 Andy posted a first machine-shop prototype to the forum: an Ultem fixed-axle yo-yo, 55 mm by 27 mm and 55 g. On October 28, 2025 Andy announced the Return Bottoms trademark for the machined line, and on November 19, 2025 No Jive axles went on sale. On February 23, 2026 Andy announced that every Return Bottoms release would give its profit, after maker's cost, fees and taxes, to a charity chosen for that release, and that Andy would keep no designer fee. Andy also said the models and engineering documents for each run would be released under the MIT open source license, and announced a Professional Volunteer Yo-Yo team whose members each design a signature yo-yo and pick its charity. Andy also made the Night Soil string with Throw-Yo Threads for the Waffle Stomper.",
+        "meta": {
+            "yya_career": "2025 — First machine-shop prototype, an Ultem fixed-axle yo-yo (July); Night Soil string with Throw-Yo Threads for the Waffle Stomper; Return Bottoms trademark announced (October 28); No Jive axles on sale (November 19)\r\n2026 — Charity model, MIT-licensed designs and Professional Volunteer Yo-Yo team announced (February 23); Pocket Watch, Demon's Fun, Acorn Mini and other Return Bottoms releases",
+            "yya_first_archived": "2025",
+            "yya_known_for": "Designer of Sickburn Yo-Yo Workshop (3D-printed) and Return Bottoms (machined, charity-funded releases). Team Throw-Yo member.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "0A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "return-bottoms",
+                    "url": "https://yoyoarchive.org/companies/return-bottoms",
+                    "title": "Return Bottoms"
+                },
+                {
+                    "slug": "sickburn-yo-yo-workshop",
+                    "url": "https://yoyoarchive.org/companies/sickburn-yo-yo-workshop",
+                    "title": "Sickburn Yo-Yo Workshop"
+                },
+                {
+                    "slug": "throw-yo-threads",
+                    "url": "https://yoyoarchive.org/companies/throw-yo-threads",
+                    "title": "Throw-Yo Threads"
                 }
             ]
         }
@@ -491,6 +558,36 @@
         }
     },
     {
+        "id": 31286,
+        "slug": "berv-throwington",
+        "url": "https://yoyoarchive.org/profiles/berv-throwington",
+        "type": "profile",
+        "title": "Berv Throwington",
+        "date_modified": "2026-11-13",
+        "content": "Berv Throwington\n\nBerv Throwington runs Throw-Yo Threads, a yo-yo string company that the Archive lists as founded in 2022. Berv winds, blends and cuts every string by hand.Each year Berv's wife picks the Baroness Blend with no brief, and Berv winds it. Berv has also made custom string runs for other makers, including Return Bottoms and G2.In reality, Berv (and Number 44) is Rob Kalajian, a mediocre yo-yo'er and active community member on the YoyoExpert Forums. A member of the Yoyo Boomers Club, Rob has helped with various fundraisers in the community, providing products and designs for various events.",
+        "meta": {
+            "yya_career": "2022 — Founding year listed for Throw-Yo Threads\r\n2023 — Potion Strings (Filtered, Semi-Filtered, Unfiltered); Elixir, Ether, Ink; commission-only Rope\r\n2024 — Serum, Vapor, Tincture, Catalyst; first Emulsion colorway (Pride, June); Gummy Skull counterweight\r\n2025 — Honey, Detergent, Solvent, Nectar; Night Soil with Sickburn Yo-Yo Workshop and Return Bottoms (June 3); first Baroness Blend announced October 10; first Project Torsion blend, Kickflip (December)\r\n2026 — Emollient, Essence, Tisane, Sericin (April 6), Pollen, Spore, Sinew; Gummy Fruiting Body, Grey Matter, Plaquette and Corvid counterweights; 2026 Baroness Blend (on sale November 1)",
+            "yya_first_archived": "2022",
+            "yya_known_for": "Founder of Throw-Yo Threads, a handmade yo-yo string company. Maker of strings, gummy counterweights, and the annual Baroness Blend.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A",
+                "5A",
+                "0A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "throw-yo-threads",
+                    "url": "https://yoyoarchive.org/companies/throw-yo-threads",
+                    "title": "Throw-Yo Threads"
+                }
+            ]
+        }
+    },
+    {
         "id": 9307,
         "slug": "betty-gallegos",
         "url": "https://yoyoarchive.org/profiles/betty-gallegos",
@@ -706,6 +803,31 @@
                     "slug": "offset",
                     "url": "https://yoyoarchive.org/companies/offset",
                     "title": "OFFSET"
+                }
+            ]
+        }
+    },
+    {
+        "id": 28632,
+        "slug": "bunny-martin",
+        "url": "https://yoyoarchive.org/profiles/bunny-martin",
+        "type": "profile",
+        "title": "Bunny Martin",
+        "date_modified": "2026-11-06",
+        "content": "Bunny Martin\n\nBunny Martin won the 1950 city yo-yo championship in Houston at age 15, beating 100 other competitors. That win qualified him for the World Yo-Yo Championship in Toronto the following year, described as the last one ever held, where he won against 500 competitors from five countries. He later spent more than 50 years as a yo-yo performer, magician and comedian, appearing at conventions, schools, churches, corporate events, camps and professional sports chapels, and performing for NFL and Major League Baseball teams. He ministered at Dallas Cowboys chapel services for 21 years, appeared on NBC's \"To Tell the Truth\", founded Reaching America's Youth, and worked in prison ministry. He served 15 years as a youth and recreation pastor on church staffs in Oklahoma City, Shreveport and San Antonio, and as assistant to the president of Mary Hardin-Baylor University in Belton, Texas.\n\nSummarized from the Fellowship of Christian Athletes Hall of Champions entry (Class of 1998), hall.fca.org/1998/bunny-martin.",
+        "meta": {
+            "yya_career": "1950 — 1st Houston city yo-yo championship (age 15, 100 competitors)\n1951 — 1st World Yo-Yo Championship, Toronto (500 competitors from five countries)",
+            "yya_first_archived": "1950",
+            "yya_known_for": "1951 World Yo-Yo Championship winner (Toronto) and a yo-yo performer, magician and comedian for more than 50 years",
+            "yya_quoted_voice": false
+        },
+        "terms": {},
+        "relations": {
+            "yya_signature_throw_products": [
+                {
+                    "slug": "bunny-martin-yo-yo",
+                    "url": "https://yoyoarchive.org/products/bunny-martin-yo-yo",
+                    "title": "Bunny Martin Yo-Yo"
                 }
             ]
         }
@@ -992,6 +1114,66 @@
         }
     },
     {
+        "id": 30996,
+        "slug": "daniel-budai",
+        "url": "https://yoyoarchive.org/profiles/daniel-budai",
+        "type": "profile",
+        "title": "Daniel Budai",
+        "date_modified": "2026-11-10",
+        "content": "Daniel Budai\n\nDaniel Budai is a Hungarian yo-yo competitor whose archived results run from 2007 to 2015. He competed in 1A, 4A and 5A and also entered X Division and open categories. He won the 5A division at the 2012 European Yoyo Championship and placed second in 5A at the same event in 2013, 2014 and 2015. He also won 5A at the Hungarian National in 2010 and 2011 and at the Czech Nationals in 2011, and placed ninth in 5A at the 2011 World Yo-Yo Contest. In 2012 YoYoFactory described him as a new member of its European contest team.",
+        "meta": {
+            "yya_career": "2007 — 1st AP, Hungary National\n2008 — 1st AP, Hungary National; 3rd X Division, Hungary National; 6th Open, Hungary National; 15th 1A, Slovakia National\n2009 — 3rd 5A, 4th 4A, 15th 1A, Hungary National; 2nd 5A, 7th X Division, Czech Nationals; 1st X Division, 17th 1A, Slovakia National\n2010 — 1st 5A, 10th 1A, Hungary National; 4th 5A, 7th 4A, European Yoyo Championship; 4th 5A, Czech Nationals; 2nd X Division, 7th Open International, Slovakia National\n2011 — 1st 5A, 5th 1A, Hungary National; 9th 5A, World Yo-Yo Contest; 4th 5A, European Yoyo Championship; 1st 5A, Czech Nationals; 5th International Open, Russia National; 6th Open International, Slovakia National\n2012 — 1st 5A, European Yoyo Championship; 2nd 5A, Hungary National\n2013 — 2nd 5A, 8th 4A, 18th 1A, European Yoyo Championship\n2014 — 2nd 5A, European Yoyo Championship\n2015 — 2nd 5A, European Yoyo Championship",
+            "yya_first_archived": "2007",
+            "yya_hometown": "Hungary",
+            "yya_known_for": "2012 European Yoyo Championship 5A champion and three-time runner-up (2013-2015). Hungarian National 5A champion in 2010 and 2011.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A",
+                "4A",
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "yoyofactory",
+                    "url": "https://yoyoarchive.org/companies/yoyofactory",
+                    "title": "YoyoFactory<span style=\"color:var(--wp--preset--color--crimson)\" aria-hidden=\"true\">*</span>"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31308,
+        "slug": "daniel-tamariz",
+        "url": "https://yoyoarchive.org/profiles/daniel-tamariz",
+        "type": "profile",
+        "title": "Daniel Tamariz",
+        "date_modified": "2026-11-13",
+        "content": "Daniel Tamariz\n\nDaniel Tamariz is a Spanish yo-yo and juggling performer from Madrid who has lived in Toulouse, France. He competes mainly in 1A and in the Art & Performance (AP) division. A Spanish newspaper profile describes his act \"Cíclico\", which combines a yo-yo with a juggling hoop, and says he trained at the Carampa circus school in Madrid and specialized in juggling at Le Lido in Toulouse.\nAt the 2023 World Yo-Yo Contest in Osaka he won the Art & Performance Grand Prix, the Entertainment Award and the Creativity Award, as listed on the IYYF site and YoYoRewind. The same newspaper says the Japanese brand MOWL paid his travel, lodging and entry for that contest.",
+        "meta": {
+            "yya_career": "2023 — WYYC Osaka Art & Performance: Grand Prix Award, Entertainment Award and Creativity Award",
+            "yya_first_archived": "2023",
+            "yya_hometown": "Madrid, Spain",
+            "yya_known_for": "Won the Art & Performance Grand Prix, Entertainment Award and Creativity Award at the 2023 World Yo-Yo Contest with a yo-yo and juggling hoop act.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "mowl",
+                    "url": "https://yoyoarchive.org/companies/mowl",
+                    "title": "MOWL"
+                }
+            ]
+        }
+    },
+    {
         "id": 21062,
         "slug": "danny-severance",
         "url": "https://yoyoarchive.org/profiles/danny-severance",
@@ -1012,6 +1194,45 @@
         },
         "terms": {},
         "relations": {}
+    },
+    {
+        "id": 31000,
+        "slug": "david-molnar",
+        "url": "https://yoyoarchive.org/profiles/david-molnar",
+        "type": "profile",
+        "title": "David Molnar",
+        "date_modified": "2026-11-10",
+        "content": "David Molnar\n\nDavid Molnar is a yo-yo competitor from Budapest, Hungary, who appears in the Archive's contest results from 2009 to 2016. He competed across 1A, 3A, 4A and 5A, and won the 5A division at the European Yo-Yo Championship in 2011, 2014, 2015 and 2016. At the 2011 EYYC he also won 3A. C3yoyodesign sponsored him and released the Dymension in 2014 as his signature throw.",
+        "meta": {
+            "yya_career": "2009 — 2nd Hungary National 5A; 4th Czech Yoyo Nationals 5A; 4th Slovakia National X Division; 7th Hungary National 4A; 8th Slovakia National 1A; 9th Czech Yoyo Nationals International Open; 10th Hungary National 1A; 11th Czech Yoyo Nationals X Division\n2010 — 2nd European Yo-Yo Championship (EYYC) 5A; 2nd Hungary National 4A; 2nd Hungary National 5A; 3rd Czech Yoyo Nationals 5A; 3rd Slovakia National X Division; 11th Slovakia National Open International; 20th European Yo-Yo Championship (EYYC) 1A\n2011 — 1st European Yo-Yo Championship (EYYC) 3A; 1st European Yo-Yo Championship (EYYC) 5A; 1st Czech Yoyo Nationals International Open; 1st UK National International X; 1st Hungary National 4A; 2nd Czech Yoyo Nationals X Division; 2nd UK National International Open; 2nd Hungary National 5A; 3rd Spain National X Division; 6th Hungary National 1A; 8th European Yo-Yo Championship (EYYC) 4A; 8th Russia National International Open\n2012 — 1st Czech Yoyo Nationals X Division; 1st UK National International Open; 1st Spain National X Division; 1st Hungary National 4A; 1st Hungary National 5A; 2nd European Yo-Yo Championship (EYYC) 5A; 2nd Hungary National 1A; 3rd European Yo-Yo Championship (EYYC) 4A; 4th Czech Yoyo Nationals International Open; 5th Spain National International Open\n2013 — 1st Czech Yoyo Nationals 5A; 1st Italy National International Open; 1st Hungary National 4A; 1st Hungary National 5A; 2nd European Yo-Yo Championship (EYYC) 4A; 3rd Czech Yoyo Nationals 4A; 3rd Hungary National 1A\n2014 — 1st European Yo-Yo Championship (EYYC) 5A; 3rd Poland National Open International; 24th European Yo-Yo Championship (EYYC) 1A\n2015 — 1st European Yo-Yo Championship (EYYC) 5A; 1st Czech Yoyo Nationals X Division; 10th Czech Yoyo Nationals International Open\n2016 — 1st European Yo-Yo Championship (EYYC) 5A",
+            "yya_first_archived": "2009",
+            "yya_hometown": "Budapest, Hungary",
+            "yya_known_for": "Hungarian 5A competitor and four-time European Yo-Yo Championship 5A winner (2011, 2014, 2015, 2016). Signature throw: the C3yoyodesign Dymension.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A",
+                "3A",
+                "4A",
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_signature_throw_products": [
+                {
+                    "slug": "dymension",
+                    "url": "https://yoyoarchive.org/products/dymension",
+                    "title": "Dymension"
+                }
+            ],
+            "yya_sponsor_companies": [
+                {
+                    "slug": "c3yoyodesign",
+                    "url": "https://yoyoarchive.org/companies/c3yoyodesign",
+                    "title": "C3Yoyodesign"
+                }
+            ]
+        }
     },
     {
         "id": 24326,
@@ -1087,6 +1308,32 @@
                 }
             ]
         }
+    },
+    {
+        "id": 31014,
+        "slug": "ewin-ee",
+        "url": "https://yoyoarchive.org/profiles/ewin-ee",
+        "type": "profile",
+        "title": "Ewin Ee",
+        "date_modified": "2026-11-10",
+        "content": "Ewin Ee\n\nEwin Ee (Ee Yong Hua) is a Kuala Lumpur yo-yo player who competed at the Malaysia National Yo-Yo Contest every year the Archive holds results for between 2006 and 2016, placing in the 2A, 4A and 5A divisions and, from 2013, 3A. Archived results show him winning the 4A division in 2008, 2010, 2011, 2013, 2014 and 2015, and the 2A division in 2012, 2013, 2014 and 2016. He also reached the 4A finals at the Asia Pacific Yo-Yo Championship in 2013, 2014 and 2015. He is associated with YoYoSkeel and co-founded the Kuala Lumpur yo-yo shop Kedaiyoyo with Muhammad Shakeel.",
+        "meta": {
+            "yya_career": "2006 — 2nd 4A Malaysia Nationals; 5th 2A Malaysia Nationals; 8th 1A Malaysia Nationals\n2007 — 2nd 2A Malaysia Nationals; 2nd 4A Malaysia Nationals; 2nd 5A Malaysia Nationals; 6th 1A Malaysia Nationals\n2008 — 1st 4A Malaysia Nationals; 3rd 2A Malaysia Nationals; 3rd 5A Malaysia Nationals\n2010 — 1st 4A Malaysia Nationals; 4th 2A Malaysia Nationals; 5th 5A Malaysia Nationals; 7th 4A Asia Pacific\n2011 — 1st 4A Malaysia Nationals; 3rd 2A Malaysia Nationals; 3rd 5A Malaysia Nationals\n2012 — 1st 2A Malaysia Nationals; 2nd 4A Malaysia Nationals; 4th 5A Malaysia Nationals\n2013 — 1st 2A Malaysia Nationals; 1st 4A Malaysia Nationals; 2nd 3A Malaysia Nationals; 3rd 5A Malaysia Nationals; 11th 4A Asia Pacific\n2014 — 1st 2A Malaysia Nationals; 1st 4A Malaysia Nationals; 2nd 3A Malaysia Nationals; 5th 5A Malaysia Nationals; 11th 4A Asia Pacific\n2015 — 1st 4A Malaysia Nationals; 2nd 2A Malaysia Nationals; 3rd 5A Malaysia Nationals; 15th 4A Asia Pacific\n2016 — 1st 2A Malaysia Nationals; 2nd 4A Malaysia Nationals; 3rd 5A Malaysia Nationals",
+            "yya_first_archived": "2006",
+            "yya_hometown": "Kuala Lumpur, Malaysia",
+            "yya_known_for": "Malaysian 4A and 2A champion across ten national contests from 2006 to 2016, with 4A finals at the Asia Pacific Championship in 2013 to 2015. Co-founder of Kedaiyoyo.",
+            "yya_quoted_voice": false,
+            "yya_signature_throw_custom": "YoYoSkeel sWINg",
+            "yya_sponsor_custom": "YoYoSkeel",
+            "yya_style": [
+                "2A",
+                "3A",
+                "4A",
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {}
     },
     {
         "id": 15796,
@@ -1187,6 +1434,37 @@
                     "slug": "yoyofactory",
                     "url": "https://yoyoarchive.org/companies/yoyofactory",
                     "title": "YoyoFactory<span style=\"color:var(--wp--preset--color--crimson)\" aria-hidden=\"true\">*</span>"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31006,
+        "slug": "george-stoyanov",
+        "url": "https://yoyoarchive.org/profiles/george-stoyanov",
+        "type": "profile",
+        "title": "George Stoyanov",
+        "date_modified": "2026-11-10",
+        "content": "George Stoyanov\n\nGeorge Stoyanov is a Bulgarian yo-yo competitor from Sofia who competed in 2A, 4A and 5A, with his strongest results in 5A. He won the 5A division at the Bulgarian National Yo-Yo Contest every year from 2010 to 2014, and added national titles in 2A (2011), 4A (2014) and X Division (2012, 2013). At the European Yoyo Championship he placed third in 5A in 2017 and 2022, and third in both 2A and 5A in 2018. In 2013 he was publicly listed as sponsored by YoYoJam.",
+        "meta": {
+            "yya_career": "2009 — 3rd X Division, Bulgarian National Contest\n2010 — 1st 5A, 3rd 1A, Bulgarian National Contest\n2011 — 1st 2A, 1st 5A, 2nd 3A, 5th 1A, Bulgarian National Contest\n2012 — 1st 5A, 1st X Division, 4th 1A, Bulgarian National Contest; 15th 5A, EYYC\n2013 — 1st 5A, 1st X Division, 4th 1A, Bulgarian National Contest; 4th 2A, 6th 5A, 7th 4A, EYYC\n2014 — 1st 4A, 1st 5A, 4th 1A, Bulgarian National Contest; 6th 4A, 8th 5A, EYYC\n2016 — 7th 5A, EYYC\n2017 — 3rd 5A, EYYC\n2018 — 3rd 2A, 3rd 5A, EYYC\n2022 — 3rd 5A, 8th Royal, EYYC",
+            "yya_first_archived": "2009",
+            "yya_hometown": "Sofia, Bulgaria",
+            "yya_known_for": "Five-time consecutive Bulgarian national 5A champion (2010-2014) and three-time European Yoyo Championship 5A bronze medalist (2017, 2018, 2022).",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "2A",
+                "4A",
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "yoyojam",
+                    "url": "https://yoyoarchive.org/companies/yoyojam",
+                    "title": "YoYoJam"
                 }
             ]
         }
@@ -2240,6 +2518,32 @@
         }
     },
     {
+        "id": 31299,
+        "slug": "kris-pyrotechnic",
+        "url": "https://yoyoarchive.org/profiles/kris-pyrotechnic",
+        "type": "profile",
+        "title": "Kris Pyrotechnic",
+        "date_modified": "2026-11-13",
+        "content": "Kris Pyrotechnic\n\nKris Pyrotechnic, known as Pyro, is a yo-yo modder and a member of Team Throw-Yo. Pyro is from North Carolina and lives in Idaho. Pyro has played since the 1999 yo-yo boom and has modified yo-yos for as long as playing. Pyro's partner says the modding started in the early 2000s and became professional work around 2006.\nPyro runs Pyrotechnic's Burnt Love, a small yo-yo modification and accessory shop that machines other brands' yo-yos, for example bearing conversions of Freehand-style yo-yos, and sells counterweights, threaders and strings. Its own releases began in July 2021 with the M.O.T.H., a modified plastic dollar-store yo-yo, followed by Moth Ballz counterweights in 2023. A Moth Ballz edition was also released with ZipLine Strings on November 1, 2024. The Archive has no contest results for Pyro.",
+        "meta": {
+            "yya_career": "1999 — Started playing during the yo-yo boom\r\n2006 — Began modifying yo-yos professionally (per Burnt Love's owners)\r\n2021 — Released the M.O.T.H. (July)\r\n2023 — Released Moth Ballz counterweights\r\n2024 — Moth Ballz edition with ZipLine Strings (November 1)",
+            "yya_first_archived": "1999",
+            "yya_hometown": "North Carolina",
+            "yya_known_for": "Yo-yo modder and Team Throw-Yo member. Runs Pyrotechnic's Burnt Love and made the M.O.T.H. and Moth Ballz.",
+            "yya_quoted_voice": false
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "throw-yo-threads",
+                    "url": "https://yoyoarchive.org/companies/throw-yo-threads",
+                    "title": "Throw-Yo Threads"
+                }
+            ]
+        }
+    },
+    {
         "id": 21069,
         "slug": "laylay-thunder",
         "url": "https://yoyoarchive.org/profiles/laylay-thunder",
@@ -2291,6 +2595,37 @@
                     "slug": "w1ld",
                     "url": "https://yoyoarchive.org/companies/w1ld",
                     "title": "W1LD"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31002,
+        "slug": "lim-aik-hwee",
+        "url": "https://yoyoarchive.org/profiles/lim-aik-hwee",
+        "type": "profile",
+        "title": "Lim Aik Hwee",
+        "date_modified": "2026-11-10",
+        "content": "Lim Aik Hwee\n\nLim Aik Hwee is a Singaporean yo-yo competitor who has competed mainly in the 4A (offstring) division, with additional placements in 1A, 2A and 5A. His results are archived from 2004 to 2019. He won the 4A division at the Asia Pacific Yo-Yo Championship in 2006, 2008, 2012 and 2016, and the Singapore National Yo-Yo Contest 4A division eight times between 2004 and 2019. He placed 5th in 4A at the 2012 World YoYo Contest. He is listed as a member of the sOMEThING team.",
+        "meta": {
+            "yya_career": "2004 — 1st 4A Singapore National; 2nd 4A Asia Pacific; 2nd 5A Asia Pacific\n2005 — 1st 4A Singapore National; 3rd 5A Singapore National; 2nd 4A Asia Pacific\n2006 — 1st 1A Singapore National; 1st 4A Singapore National; 1st 5A Singapore National; 3rd 2A Singapore National; 1st 4A Asia Pacific\n2007 — 1st 4A Singapore National; 2nd 2A Singapore National; 2nd 5A Singapore National; 5th 1A Singapore National\n2008 — 1st 4A Singapore National; 2nd 2A Singapore National; 2nd 5A Singapore National; 1st 4A Asia Pacific\n2009 — 3rd 4A Singapore National\n2012 — 1st 4A Singapore National; 1st 4A Asia Pacific; 5th 4A World YoYo Contest\n2016 — 1st 4A Singapore National; 1st 4A Asia Pacific\n2019 — 1st 4A Singapore National",
+            "yya_first_archived": "2004",
+            "yya_hometown": "Singapore",
+            "yya_known_for": "Singapore 4A competitor with four Asia Pacific 4A titles (2006, 2008, 2012, 2016) and eight Singapore National 4A titles (2004-2019).",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "2A",
+                "4A",
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "something",
+                    "url": "https://yoyoarchive.org/companies/something",
+                    "title": "sOMEThING"
                 }
             ]
         }
@@ -2350,6 +2685,52 @@
                 }
             ]
         }
+    },
+    {
+        "id": 31004,
+        "slug": "lorenzo-sabatini",
+        "url": "https://yoyoarchive.org/profiles/lorenzo-sabatini",
+        "type": "profile",
+        "title": "Lorenzo Sabatini",
+        "date_modified": "2026-11-10",
+        "content": "Lorenzo Sabatini\n\nLorenzo Sabatini is an Italian yo-yo player from Abbadia San Salvatore, in Tuscany. He began playing in 1999 and has competed in the Archive's results from the 2006 World YoYo Contest through 2024, across 1A, 3A, 4A and offstring-style divisions. He is a multiple Italian national and European champion, with European titles in 3A and 4A, and he won the Over 40 division at the 2022 Online World YoYo Contest and the Over 40 Master Class at the 2024 World YoYo Contest in Cleveland. He performs professionally at festivals and on television and cruise ships.",
+        "meta": {
+            "yya_career": "2006 — 9th World YoYo Contest 1A\n2008 — 7th World YoYo Contest 4A; 1st Italian Nationals 1A; 1st Italian Nationals X Division\n2009 — 1st Italian Nationals 1A; 2nd Italian Nationals AP; 1st Italian Nationals X Division\n2010 — 1st European Championship 3A; 2nd European Championship 4A; 3rd European Championship 1A; 1st Italian Nationals 4A; 1st Czech Nationals X Division; 5th Czech Nationals International Open\n2011 — 2nd European Championship 3A; 2nd European Championship 4A; 1st Italian Nationals 4A; 5th Italian Nationals 1A\n2012 — 1st European Championship 4A; 2nd European Championship 3A; 1st Italian Nationals 1A; 1st Italian Nationals X Division\n2013 — 1st European Championship 4A; 2nd European Championship 3A; 15th European Championship 1A; 2nd Italian Nationals 1A; 1st Italian Nationals X Division\n2014 — 2nd European Championship 4A; 5th European Championship 3A; 11th European Championship 1A; 3rd Italian Nationals 1A; 1st Italian Nationals X Division\n2015 — 2nd European Championship 4A; 3rd European Championship 3A\n2016 — 2nd European Championship 3A\n2019 — 1st European Championship 3A; 3rd European Championship 4A\n2022 — 1st Online World YoYo Contest Over 40; 3rd European Championship Doublehanded; 6th European Championship 4A\n2023 — 2nd Czech Nationals X Division; 5th Czech Nationals 4A/Offstring\n2024 — 1st World YoYo Contest Over 40 Master Class; 2nd European Championship Doublehanded; 4th European Championship 4A",
+            "yya_first_archived": "2006",
+            "yya_hometown": "Abbadia San Salvatore, Italy",
+            "yya_known_for": "Multiple Italian and European champion, including European 4A titles in 2012 and 2013, and Over 40 world champion at the 2024 World YoYo Contest.",
+            "yya_quoted_voice": false,
+            "yya_signature_throw_custom": "Oxygène Megatron",
+            "yya_style": [
+                "1A",
+                "3A",
+                "4A"
+            ]
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 31008,
+        "slug": "luke-roberts",
+        "url": "https://yoyoarchive.org/profiles/luke-roberts",
+        "type": "profile",
+        "title": "Luke Roberts",
+        "date_modified": "2026-11-10",
+        "content": "Luke Roberts\n\nLuke Roberts is a British yo-yo player who competed in 1A, 2A and 4A. He started yo-yoing in 1998 at age 14 and, as a member of the British Yo-Yo Association, helped run UK regional and national contests. The Archive records him from the 2005 World YoYo Contest through the 2014 UK National Yo-Yo Contest, with five consecutive UK National 2A titles (2006-2010) and X Division titles in 2007 and 2009-2012. He placed 8th in 2A at the 2006 World YoYo Contest and took 3rd in 4A at the 2010 European Yoyo Championship. In 2015 he founded the UK online store YoYoVillage.",
+        "meta": {
+            "yya_career": "2005 — 18th World YoYo Contest 1A\n2006 — 8th World YoYo Contest 2A; 1st UK National 2A; 2nd UK National 1A\n2007 — 1st UK National 2A; 1st UK National X\n2008 — 1st UK National 2A\n2009 — 1st UK National 2A; 1st UK National X\n2010 — 1st UK National 2A; 1st UK National X; 3rd European Yoyo Championship 4A; 4th European Yoyo Championship 2A\n2011 — 4th UK National 1A; 1st UK National X Division; 6th European Yoyo Championship 4A\n2012 — 5th UK National 1A; 1st UK National X Division; 3rd European Yoyo Championship 2A\n2013 — 8th UK National 1A; 2nd UK National X Division\n2014 — 4th UK National 1A; 3rd UK National X Division",
+            "yya_first_archived": "2005",
+            "yya_known_for": "Five-time consecutive UK National 2A champion (2006-2010) and multiple-time UK X Division champion, also placing at the World and European championships.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A",
+                "2A",
+                "4A"
+            ]
+        },
+        "terms": {},
+        "relations": {}
     },
     {
         "id": 24344,
@@ -2888,6 +3269,68 @@
         }
     },
     {
+        "id": 31301,
+        "slug": "nic-conrick",
+        "url": "https://yoyoarchive.org/profiles/nic-conrick",
+        "type": "profile",
+        "title": "Nic Conrick",
+        "date_modified": "2026-11-13",
+        "content": "Nic Conrick\n\nNic Conrick is an Australian-born artist, maker and musician based in Adelaide, and a member of Team Throw-Yo. He has thrown yo-yos for about three decades and now makes yo-yos, string and counterweights for extreme 0A tricks. He makes them under the CowClops name.\nNic joined Team Throw-Yo on May 17, 2024, as its first member. In 2024 he posted hand-sculpted counterweights made from PVC clay, and released the Slim Dude Gen 1 (mountain ash), the Secret Handshake (coachwood) and the Leatherjacket counterweights (leather and suede). The Slim Dude Gen 2, in budgeroo, followed in 2025. CowClops items were prizes in the Hydr0A series in the YoYoExpert Fixed Axle February 2025 thread. The Archive has no contest results for Nic.",
+        "meta": {
+            "yya_career": "2024 — Joined Team Throw-Yo (May 17); sculpted PVC clay counterweights (July); Slim Dude Gen 1, Secret Handshake and Leatherjacket counterweights\r\n2025 — Slim Dude Gen 2; CowClops prizes in the Hydr0A series, YoYoExpert Fixed Axle February (February)",
+            "yya_first_archived": "2024",
+            "yya_hometown": "Adelaide, Australia",
+            "yya_known_for": "Maker behind CowClops and Team Throw-Yo member. Makes wooden yo-yos, string and counterweights for extreme 0A.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "0A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "throw-yo-threads",
+                    "url": "https://yoyoarchive.org/companies/throw-yo-threads",
+                    "title": "Throw-Yo Threads"
+                },
+                {
+                    "slug": "cowclops",
+                    "url": "https://yoyoarchive.org/companies/cowclops",
+                    "title": "CowClops"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31284,
+        "slug": "number-44",
+        "url": "https://yoyoarchive.org/profiles/number-44",
+        "type": "profile",
+        "title": "Number 44",
+        "date_modified": "2026-11-13",
+        "content": "Number 44\n\nNumber 44 is a fictional character created for Throw-Yo Threads, the handmade yo-yo string company run by Berv Throwington in Simsbury, Connecticut. The Archive lists the character because some of  the yo-yo community is aware of the joke. Number 44 is not a competitor and has no contest record. The character appears as the brand's voice on the Throw-Yo website, in its order emails and in its gift guide.Throw-Yo signs the character's text \"Number 44, Curator of Odd Strings and Otherworldly Mishap\". It is written as a dry, deadpan voice that presents itself as a materials analyst and treats the string catalog with grudging respect. In the gift guide it introduces itself as the curator of the Throw-Yo Threads string catalog. The character writes an annual editorial on the Baroness Blend, the string whose blend is chosen each year by Berv's wife. The site also runs posts under a \"44's Takeover\" category, set in a monospaced data-line style. Project Torsion, Throw-Yo's Patreon program of monthly strings and exclusive colorways, is part of the same brand.",
+        "meta": {
+            "yya_known_for": "Fictional curator and brand voice of Throw-Yo Threads. Writes the annual Baroness Blend editorial and the \"44's Takeover\" posts. Number 44 is also the Curator of Odd Strings and Otherworldly Mishap for Project Torison.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A",
+                "5A",
+                "0A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "throw-yo-threads",
+                    "url": "https://yoyoarchive.org/companies/throw-yo-threads",
+                    "title": "Throw-Yo Threads"
+                }
+            ]
+        }
+    },
+    {
         "id": 22955,
         "slug": "oliver-browner",
         "url": "https://yoyoarchive.org/profiles/oliver-browner",
@@ -3026,6 +3469,45 @@
                     "slug": "flores",
                     "url": "https://yoyoarchive.org/companies/flores",
                     "title": "Flores Yo-Yo Company"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31010,
+        "slug": "petr-kavka",
+        "url": "https://yoyoarchive.org/profiles/petr-kavka",
+        "type": "profile",
+        "title": "Petr Kavka",
+        "date_modified": "2026-11-10",
+        "content": "Petr Kavka\n\nPetr Kavka (nicknamed \"Peťan\") is a Czech yo-yo player from Prague who competes in 1A and 5A. He took up the yo-yo in 2006 and has been in the Archive's results since that year's Czech Nationals. He has won the 5A division at the European Yoyo Championship (EYYC) in 2010, 2019, 2022 and 2026, and has won the Czech Nationals in both 1A (2013) and 5A. He is a co-founder of SLUSNY, the Czech yo-yo shop and community, where he also works, and he has been a member of the CLYW (Caribou Lodge) team.",
+        "meta": {
+            "yya_career": "2006 — 3rd Beginners (Czech Nationals)\n2007 — 9th 1A, 1st X Division (Czech Nationals)\n2008 — 3rd 1A (Czech Nationals)\n2009 — 2nd 1A, 1st 5A, 4th X Division (Czech Nationals); 2nd 4A, 1st 5A (Hungary Nationals)\n2010 — 5th 1A, 1st 5A (Czech Nationals); 5th 1A, 5th 4A, 1st 5A (EYYC); 7th 5A (World YoYo Contest)\n2011 — 3rd 1A (Czech Nationals); 7th 1A (EYYC); 4th Open (Hungary Nationals); 6th Open (Russia Nationals); 9th Open (Slovakia Nationals); 2nd Open (Spain Nationals)\n2012 — 5th 1A, 3rd 5A (Czech Nationals); 11th 1A (EYYC); 2nd Open (Hungary Nationals); 5th Open (Slovakia Nationals)\n2013 — 1st 1A, 2nd 5A (Czech Nationals); 10th 1A, 5th 5A (EYYC); 2nd 5A, 7th Open (Slovakia Nationals); 10th 5A (World YoYo Contest)\n2014 — 2nd 1A, 3rd 4A, 1st 5A (Czech Nationals); 13th 1A, 3rd 5A (EYYC); 3rd 4A, 1st 5A, 1st Open (Slovakia Nationals)\n2015 — 2nd 1A, 2nd X Division (Czech Nationals); 8th 1A, 3rd 5A (EYYC); 4th Open (France Nationals); 1st Open, 2nd X Division (Spain Nationals)\n2016 — 8th 1A Elite, 4th 4A, 1st 5A, 4th X Division (Czech Nationals); 13th 1A, 2nd 5A (EYYC)\n2017 — 5th 1A Elite, 1st 5A (Czech Nationals)\n2019 — 1st 5A (EYYC)\n2021 — 5th 1A Pro (Czech Nationals)\n2022 — 7th 1A Pro, 1st Royal (Czech Nationals); 12th 1A, 1st 5A, 2nd Royal (EYYC)\n2023 — 7th 1A Pro (Czech Nationals)\n2024 — 5th 1A Pro (Czech Nationals); 13th 1A, 2nd 5A, 3rd Royal (EYYC)\n2026 — 1st 5A (EYYC)",
+            "yya_first_archived": "2006",
+            "yya_hometown": "Prague, Czech Republic",
+            "yya_known_for": "Four-time EYYC 5A champion (2010, 2019, 2022, 2026) and Czech national champion in 1A (2013) and 5A. Co-founder of SLUSNY.",
+            "yya_quoted_voice": false,
+            "yya_signature_throw_custom": "SLUSNY Baby",
+            "yya_sponsor_custom": "SLUSNY",
+            "yya_style": [
+                "1A",
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_signature_throw_products": [
+                {
+                    "slug": "caribou-lodge-cliff",
+                    "url": "https://yoyoarchive.org/products/caribou-lodge-cliff",
+                    "title": "Cliff"
+                }
+            ],
+            "yya_sponsor_companies": [
+                {
+                    "slug": "caribou-lodge-yo-yo-works",
+                    "url": "https://yoyoarchive.org/companies/caribou-lodge-yo-yo-works",
+                    "title": "Caribou Lodge Yo-Yo Works"
                 }
             ]
         }
@@ -3674,6 +4156,37 @@
         }
     },
     {
+        "id": 31012,
+        "slug": "quentin-godet",
+        "url": "https://yoyoarchive.org/profiles/quentin-godet",
+        "type": "profile",
+        "title": "Quentin Godet",
+        "date_modified": "2026-11-10",
+        "content": "Quentin Godet\n\nQuentin Godet is a French yo-yo player from Conflans-Sainte-Honorine, near Paris, who competes mainly in 4A (offstring). He received his first yo-yo as a Christmas gift and entered his first French national contest in 2011, where he won 4A. He won the European Yo-Yo Championship 4A title in 2014, 2015 and 2017, and was runner-up in 2019 and 2024; in 2024 he also placed third in Doublehanded. He also competed in 1A and in international open divisions. Godet joined the iYoYo team in 2016 and works as a professional yo-yo performer and instructor.",
+        "meta": {
+            "yya_career": "2011 — 1st 4A France Nationals; 6th 1A France Nationals\n2012 — 5th 4A EYYC; 1st 4A France Nationals; 5th 1A France Nationals; 2nd International Open UK Nationals\n2013 — 3rd 4A EYYC; 1st 4A France Nationals; 3rd 1A France Nationals; 3rd 4A Spain Nationals; 11th International Open Spain Nationals\n2014 — 1st 4A EYYC; 1st 4A France Nationals; 2nd 1A France Nationals\n2015 — 1st 4A EYYC; 1st 4A Czech Nationals; 8th International Open Czech Nationals; 1st 4A Spain Nationals; 5th International Open Spain Nationals; 1st 4A France Nationals; 3rd 1A France Nationals\n2017 — 1st 4A EYYC\n2019 — 2nd 4A EYYC\n2021 — 2nd 4A Czech Nationals\n2022 — 3rd 4A EYYC; 7th 1A Open Turkey Nationals\n2023 — 4th 4A Czech Nationals\n2024 — 2nd 4A EYYC; 3rd Doublehanded EYYC",
+            "yya_first_archived": "2011",
+            "yya_hometown": "Conflans-Sainte-Honorine, France",
+            "yya_known_for": "Three-time European Yo-Yo Championship 4A winner (2014, 2015, 2017) and long-running French 4A national champion.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "4A",
+                "Doublehanded",
+                "Open"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "iyoyo",
+                    "url": "https://yoyoarchive.org/companies/iyoyo",
+                    "title": "iYoYo"
+                }
+            ]
+        }
+    },
+    {
         "id": 18591,
         "slug": "rei-iwakura",
         "url": "https://yoyoarchive.org/profiles/rei-iwakura",
@@ -3787,6 +4300,34 @@
                     "slug": "dis",
                     "url": "https://yoyoarchive.org/companies/dis",
                     "title": "Dis"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31295,
+        "slug": "richie-kretzschmar",
+        "url": "https://yoyoarchive.org/profiles/richie-kretzschmar",
+        "type": "profile",
+        "title": "Richie Kretzschmar",
+        "date_modified": "2026-11-13",
+        "content": "Richie Kretzschmar\n\nRichie Kretzschmar is a yo-yo player and member of Team Throw-Yo, the crew of throwers, makers and artists around Throw-Yo Threads. He goes by \"Five Finger Kickflip\" on the team page. He started yoyoing in the 7th grade during the 1990s yo-yo boom, learning from a Duncan VHS tape with a friend. In his early twenties he found the YoYoNation and YoYoExpert forums, traded yo-yos to try the new aluminum brands, and settled into unresponsive play. He says the throws from 2009 to 2013 hold a special place for him.\nHe prefers old-school responsive tricks from that Duncan tape. Seth McNeeley (yodaddyo) introduced him to 0A in 2025, and he spent that year practicing it daily. He now mixes 0A with those older 1A tricks. A January 2026 trick tutorial by Seth McNeeley was made for Richie Kretzschmar's Baja Blast Yo-Yo Invitational. The Archive has not found independent confirmation of that event, and has no contest results for him.",
+        "meta": {
+            "yya_first_archived": "2026",
+            "yya_known_for": "Team Throw-Yo member (\"Five Finger Kickflip\"). Mixes 0A with old-school responsive 1A tricks.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A",
+                "0A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "throw-yo-threads",
+                    "url": "https://yoyoarchive.org/companies/throw-yo-threads",
+                    "title": "Throw-Yo Threads"
                 }
             ]
         }
@@ -4649,6 +5190,93 @@
                     "slug": "sochi",
                     "url": "https://yoyoarchive.org/companies/sochi",
                     "title": "Sochi"
+                }
+            ]
+        }
+    },
+    {
+        "id": 30998,
+        "slug": "vashek-kroutil",
+        "url": "https://yoyoarchive.org/profiles/vashek-kroutil",
+        "type": "profile",
+        "title": "Vashek Kroutil",
+        "date_modified": "2026-11-10",
+        "content": "Vashek Kroutil\n\nVashek Kroutil (Václav Kroutil) is a Czech 1A competitor from Prague. He won the 1A division at the European Yoyo Championship in 2010 and the 1A division at the Czech Yoyo Nationals in 2007, 2008, 2010 and 2012, with further podium finishes at Czech, Slovak, Hungarian, Spanish and French national contests. He is a long-time member of the YoYoFactory team and a co-founder of the Czech yo-yo shop SLUSNY.",
+        "meta": {
+            "yya_career": "2006 — 1st Czech Yoyo Nationals 1A (Advanced)\n2007 — 1st Czech Yoyo Nationals 1A\n2008 — 1st Czech Yoyo Nationals 1A; 2nd Hungary National Open; 4th Slovakia National 1A\n2009 — 2nd Slovakia National 1A\n2010 — 1st European Yoyo Championship 1A; 1st Czech Yoyo Nationals 1A; 2nd Slovakia National Open International\n2011 — 1st Slovakia National Open International; 2nd Czech Yoyo Nationals 1A; 3rd Hungary National Open International; 3rd Spain National International Open\n2012 — 1st Czech Yoyo Nationals 1A; 1st Hungary National Open International; 2nd European Yoyo Championship 1A; 2nd Slovakia National Open International\n2013 — 1st Slovakia National Open International; 2nd Czech Yoyo Nationals 1A; 5th European Yoyo Championship 1A\n2014 — 15th European Yoyo Championship 1A\n2015 — 1st France National International Open; 3rd Spain National International Open; 6th Czech Yoyo Nationals 1A",
+            "yya_first_archived": "2006",
+            "yya_hometown": "Prague, Czech Republic",
+            "yya_known_for": "2010 European Yoyo Championship 1A winner and multiple Czech Yoyo Nationals 1A champion. Signature model: YoYoFactory Czech Point.",
+            "yya_quoted_voice": false,
+            "yya_signature_throw_custom": "CZM8 (Czech Mate)",
+            "yya_sponsor_custom": "SLUSNY (co-founder)",
+            "yya_style": [
+                "1A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_signature_throw_products": [
+                {
+                    "slug": "yoyofactory-czech-point",
+                    "url": "https://yoyoarchive.org/products/yoyofactory-czech-point",
+                    "title": "Czech Point"
+                }
+            ],
+            "yya_sponsor_companies": [
+                {
+                    "slug": "yoyofactory",
+                    "url": "https://yoyoarchive.org/companies/yoyofactory",
+                    "title": "YoyoFactory<span style=\"color:var(--wp--preset--color--crimson)\" aria-hidden=\"true\">*</span>"
+                }
+            ]
+        }
+    },
+    {
+        "id": 31314,
+        "slug": "veronika-kamenska",
+        "url": "https://yoyoarchive.org/profiles/veronika-kamenska",
+        "type": "profile",
+        "title": "Veronika Kamenská",
+        "date_modified": "2026-11-13",
+        "content": "Veronika Kamenská\n\nVeronika Kamenská is a yo-yo player from the Czech Republic who competes in the women's division. She placed 2nd at the 2016 European Yo-Yo Championship and won the women's division in 2018 and 2019. She also placed 2nd in Women's Freestyle at the 2024 World Yo-Yo Contest in Cleveland. A profile of Czech player Kateřina Halíková credits Kamenská with helping her join Team AceYo.",
+        "meta": {
+            "yya_career": "2016 — 2nd Women's, European Yo-Yo Championship\n2018 — 1st Women's, European Yo-Yo Championship\n2019 — 1st Women's, European Yo-Yo Championship\n2024 — 2nd Women's Freestyle, World Yo-Yo Contest",
+            "yya_first_archived": "2016",
+            "yya_known_for": "Czech women's player. European Yo-Yo Championship women's division winner in 2018 and 2019, and 2nd in Women's Freestyle at the 2024 World Yo-Yo Contest.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "1A"
+            ]
+        },
+        "terms": {},
+        "relations": {}
+    },
+    {
+        "id": 31310,
+        "slug": "yoshihiro-abe",
+        "url": "https://yoyoarchive.org/profiles/yoshihiro-abe",
+        "type": "profile",
+        "title": "Yoshihiro Abe",
+        "date_modified": "2026-11-13",
+        "content": "Yoshihiro Abe\n\nYoshihiro Abe is a 5A player from Sapporo, Japan. A Duncan Toys feature describes his 5A play as electric and his tricks as highly original. He placed 3rd in 5A at the 2018 World Yo-Yo Contest and 2nd in 2019, and in 2020 he won the 5A division at the Japan National Yo-Yo Contest while on Team Duncan. He was 2nd in 5A at the 2021 Online World Yo-Yo Contest and at the 2022 Japan National Yo-Yo Contest, behind Sora Ishikawa both times, and won 5A at the 2024 North Japan Yo-Yo Contest.",
+        "meta": {
+            "yya_career": "2018 — 3rd 5A, World Yo-Yo Contest\n2019 — 2nd 5A, World Yo-Yo Contest\n2020 — 1st 5A, Japan National Yo-Yo Contest\n2021 — 2nd 5A, Online World Yo-Yo Contest\n2022 — 2nd 5A, Japan National Yo-Yo Contest\n2024 — 1st 5A, North Japan Yo-Yo Contest",
+            "yya_first_archived": "2018",
+            "yya_hometown": "Sapporo, Japan",
+            "yya_known_for": "Sapporo-based 5A player. 2020 Japan National 5A champion and 2nd in 5A at the World Yo-Yo Contest in 2019 and at the 2021 Online World Yo-Yo Contest.",
+            "yya_quoted_voice": false,
+            "yya_style": [
+                "5A"
+            ]
+        },
+        "terms": {},
+        "relations": {
+            "yya_sponsor_companies": [
+                {
+                    "slug": "duncan-toys",
+                    "url": "https://yoyoarchive.org/companies/duncan-toys",
+                    "title": "Duncan Toys"
                 }
             ]
         }
